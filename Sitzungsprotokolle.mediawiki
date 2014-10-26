@@ -1,7 +1,7 @@
 Hier sind alle Links zu den Sitzungsprotokollen zu finden. Unterteilt sind diese in Gruppen- und Tutorentreffen.
 
 == Übersicht ==
-* Die Redlinks werden nach und nach mit einer gültigen URL versehen.
+Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 
 == Protokolle Gruppentreffen ==
 {| 
