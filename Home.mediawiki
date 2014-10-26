@@ -19,7 +19,7 @@ Hier ist eine Übersicht über unsere interne Rollenverteilung zu finden.
 * [https://github.com/s3354713 Philipp Waack]
 
 === Assistent ===
-* Philipp Jäschke
+* [https://github.com/Bartmen Philipp Jäschke]
 
 === Sekretär ===
 * [https://github.com/KoehlerTill Till Köhler]
