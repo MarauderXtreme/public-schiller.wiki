@@ -1,0 +1,1 @@
+[https://fusionforge.zih.tu-dresden.de/plugins/mediawiki/wiki/swt14w17/images/4/46/Anwendungsfaelle.pdf Hier] ist eine aktuelle Übersicht über alle Anwendungsfälle inklusive Zuordnung zu den Akteuren.
