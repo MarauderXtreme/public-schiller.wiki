@@ -9,7 +9,7 @@ Dies ist das öffentliche Wiki der [http://group17.kepler.international SWT-Grup
 
 [[Aufgabenstellung | Buchhandlung SCHILLER]]
 
-== Rollen ==
+== Rollenverteilung ==
 Hier ist eine Übersicht über unsere interne Rollenverteilung zu finden.
 
 === Kunde/Tutor ===
