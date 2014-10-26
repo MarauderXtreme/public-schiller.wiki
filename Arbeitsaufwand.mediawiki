@@ -1,0 +1,29 @@
+Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
+
+== Philipp Waack ==
+
+== Philipp Jäschke ==
+
+== Till Köhler ==
+* Fr, 17.10.14, 17:15 - 19:15: Teamtreffen (siehe Protokoll)
+* So, 19.10.14, 13:00 - 18:00: Download/Installation/Einrichtung von Spring Tool Suite, Maven, Git und GitHub for Windows; Grobentwurf Anwendungsfalldiagramm
+* Mo, 20.10.14, 13:30 - 15:30: Teamtreffen (siehe Protokoll)
+* Mo, 20.10.14, 19:00 - 19:30: Download/Installation/Einrichtung von Salespoint Framework und MagicDraw
+* Mi, 22.10.14, 13:00 - 14:30: Feinentwurf Anwendungsfalldiagramm
+* Mi, 22.10.14, 18:30 - 19:30: Tutorentreffen (siehe Protokoll)
+* Sa, 25.10.14, 12:00 - 16:00: Download/Installation/Einrichtung von Latex; Einarbeiten in Latex; Erstellung einer kompletten Anwendungsfallübersicht
+* Sa, 25.10.14, 17:00 - 19:00: Download/Installation/Einrichtung von Java 8, Spring Tool Suite, Maven, Git, SalesPoint Framework, MagicDraw und Latex auf dem Laptop
+* ''' Bisheriger Gesamtaufwand: 18 h'''
+
+== Maximilian Dühr ==
+
+== Christoph Kepler ==
+* Fr, 17.10.14, 0735 - 0940: Inbetriebnahme der Website, Einrichtung von Fusionforge
+* So, 19.10.14, 0900 - 1110: Eclipse, STS, Maven, Salespoint
+* So, 19.10.14, 1600 - 1725: Hilfe bei Einrichtung von Git
+* Mo, 20.10.14, 1330 - 1530: Teamtreffen (siehe Protokoll)
+* Di, 21.10.14, 0945 - 1020: Update der Website mit allen nötigen Inhalten, Schaltung der Domain-Weiterleitung
+* Di, 21.10.14, 1450 - 1620: Update der Website mit allen nötigen Inhalten
+* Mi, 22.10.14, 1830 - 1900: Tutorentreffen (siehe Protokoll)
+* Fr, 24.10.14, 2030 - 2330: Einrichtung Github Repository, Übertragung der Daten aus 
+* So, 26.10.14, 0720 - 1130: Einrichtung public Repository
