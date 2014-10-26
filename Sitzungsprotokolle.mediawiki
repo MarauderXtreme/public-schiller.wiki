@@ -1,25 +1,25 @@
-Hier sind alle Links zu den Protokollen zufinden. Unterteilt in Gruppen- und Tutorentreffen.
+Hier sind alle Links zu den Sitzungsprotokollen zu finden. Unterteilt sind diese in Gruppen- und Tutorentreffen.
 
 == Übersicht ==
-* Die Redlinks werden nach und nach befüllt.
+* Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 
 == Protokolle Gruppentreffen ==
 {| 
 | colspan="6" align="center" | '''2014'''
 |-
 | Oktober
-| NULL
+| ---
 | [[Gruppentreffen 2014-10-17]]
 | [[Gruppentreffen 2014-10-20]]
 | [[Gruppentreffen 2014-10-27]]
-| NULL
+| ---
 |-
 | November
 | [[Gruppentreffen 2014-11-03]]
 | [[Gruppentreffen 2014-11-10]]
 | [[Gruppentreffen 2014-11-17]]
 | [[Gruppentreffen 2014-11-24]]
-| NULL
+| ---
 |-
 | Dezember
 | [[Gruppentreffen 2014-12-01]]
@@ -35,18 +35,18 @@ Hier sind alle Links zu den Protokollen zufinden. Unterteilt in Gruppen- und Tut
 | colspan="6" align="center" | '''2014'''
 |-
 | Oktober
-| NULL
-| NULL
+| ---
+| [[Tutorentreffen 2014-10-14]]
 | [[Tutorentreffen 2014-10-22]]
 | [[Tutorentreffen 2014-10-29]]
-| NULL
+| ---
 |-
 | November
 | [[Tutorentreffen 2014-11-05]]
 | [[Tutorentreffen 2014-11-12]]
 | [[Tutorentreffen 2014-11-19]]
 | [[Tutorentreffen 2014-11-26]]
-| NULL
+| ---
 |-
 | Dezember
 | [[Tutorentreffen 2014-12-03]]
