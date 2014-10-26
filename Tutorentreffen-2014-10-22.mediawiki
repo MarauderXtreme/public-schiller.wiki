@@ -1,0 +1,92 @@
+== Anwesenheit ==
+ '''Anwesend'''  Chris, Christoph, PW, PS, Till, Maximillian (7 Minuten zu spät!!! ;-))
+ '''Leitung''' Christoph
+ '''Protokoll''' Chris
+
+== Start ==
+1830
+
+== Kommunikationswege ==
+* Gerne Privat (Facebook, Skype, ...)
+* Offizielle Kommunikation über die Mailingliste
+** Solange Max noch Probleme hat Weiterleitung an ihn
+
+== Software ==
+* Alles eingerichtet (allgemeines Nicken)
+* Frage nach PHP
+** Bei internen Gruppen absolut nix zu machen
+
+== Abgabe ==
+* Soll über das SCM laufen
+* Github darf genutzt werden
+** Leute müssen eingeladen werden
+** Wir werden drüber diskutieren
+* Vernünftige Ordnerstruktur
+
+== Aufgaben bis nächste Woche ==
+* [http://group17.kepler.international | Website] verbessern
+** CSS einfügen
+* Diagramme
+** Use-Case
+** Top-Level
+** Klassen
+** Sequenz
+* Pflichtenheft anfangen
+* CRC-Karten vorbereiten
+* GUI-Vorlage
+
+== Hosting unserer Anwendung ==
+* Nur auf dem [http://localhost:8080 | Localhorst]
+* Es wird zum Zeigen nur auf den jeweiligen Rechnern ausgeführt
+* Auf dem Server wird nix liegen :'-(
+
+== Ablaufplan ==
+* Tutor schaut sich's an
+* Anmerkung zur GUI
+* Entwurfsphase wird mehr als vorgesehen
+* Erster Eindruck okay
+
+== Design ==
+* Obliegt uns selbst
+* Vom Kunden bekommen wir nix
+* Lizenzrecht beachten!!!
+* Nichts Anstößiges, Rechtsverletzendes, ...
+
+== Funktionalitäten klären ==
+* Warenkorb ?
+** Warenkorb aus dem Salespoint
+** Kaufen nur als Registered
+* Benutzerkonten für Kunden
+** Ja, Wichtigstes
+* Benutzerkonto für Angestellte
+** Rollen realisieren
+** zum Beispiel Bestände ausgeben
+** Admin sollte noch dazu kommen (Obwohl Berechtigungen nicht groß unterschiedlich sind)
+* Rollen
+** Anonymous/Guest
+** Authentifizierter Nutzer
+** Angestellter
+** Admin
+* Kontoverwaltung
+** Password reset
+** Account deaktivieren
+* Kalender
+** Räume hinzufügen
+
+== Eigene Ideen ==
+* Kommen dann später
+* Sollen unseren Programmierstil testen
+* Patterns benutzen
+
+== Pflichtenheft ==
+* Muss
+* Kann
+* Wunsch
+
+== Github Abstimmung ==
+* Abstimmung: 3 / 0 / 2
+* Antrag wird angenommen
+* Chris kümmert sich um den Git Account
+
+== Ende ==
+1930
