@@ -28,4 +28,4 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 22.10.14, 1830 - 1900: Tutorentreffen (siehe Protokoll)
 * Fr, 24.10.14, 2030 - 2330: Einrichtung Github Repository, Übertragung der Daten aus 
 * So, 26.10.14, 0720 - 1130: Einrichtung public Repository
-* So, 26.10.14, 1540 - 1850: STS for Linux Probleme, ZURB Magic for the Website
+* So, 26.10.14, 1540 - 1930: STS for Linux Probleme, ZURB Magic for the Website
