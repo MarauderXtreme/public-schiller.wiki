@@ -1,2 +1,31 @@
 Welcome to the public-schiller wiki!
 Hier werden alle public files hochgeladen, Protokolle geführt und Fortschritte aufgeschrieben.
+
+== Gruppe der 17==
+
+Dies ist das öffentliche Wiki der [http://group17.kepler.international SWT-Gruppe 17].
+
+== Aufgabe ==
+
+[[Aufgabenstellung | Buchhandlung SCHILLER]]
+
+== Rollen ==
+Hier ist eine Übersicht über unsere interne Rollenverteilung zu finden.
+
+=== Kunde/Tutor ===
+* [https://github.com/chryb Christoph Biering]
+
+=== Chefprogrammierer ===
+* [https://github.com/s3354713 Philipp Waack]
+
+=== Assistent ===
+* Philipp Jäschke
+
+=== Sekretär ===
+* [https://github.com/KoehlerTill Till Köhler]
+
+=== Testveranwortlicher ===
+* [https://github.com/MDuehr Maximillian Dühr]
+
+=== Operator ===
+* [ https://github.com/MarauderXtreme Christoph Kepler]
