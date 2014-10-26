@@ -1,0 +1,3 @@
+Die Übersichtsseite soll alle Links für den Schnellzugriff aufbewahren.
+
+* [[Anwendungsfälle]]
