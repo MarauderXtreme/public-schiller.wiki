@@ -14,8 +14,10 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Sa, 25.10.14, 12:00 - 16:00: Download/Installation/Einrichtung von Latex; Einarbeiten in Latex; Erstellung einer kompletten Anwendungsfallübersicht
 * Sa, 25.10.14, 17:00 - 19:00: Download/Installation/Einrichtung von Java 8, Spring Tool Suite, Maven, Git, SalesPoint Framework, MagicDraw und Latex auf dem Laptop
 * So, 26.10.14 12:15 - 16:15: Überarbeiten der Anwendungsfälle; Einarbeiten in MagicDraw UML; Erstellung eines Use-Case-Diagramms
-* So, 26.10.14 18:45 - 23:15: Erarbeitung und Erstellung der Sitzungprotokolle 2014-10-17 und 2014-10-20 mit Latex; Erarbeitung und Erstellung der Tutorenprotokolle 2014-10-14 und 2014-10-22 mit Latex
-* ''' Bisheriger Gesamtaufwand: 26,5 h'''
+* So, 26.10.14 18:45 - 23:15: Erarbeitung und Erstellung der Protokolle Gruppntreffen 2014-10-17 und 2014-10-20 mit Latex; Erarbeitung und Erstellung der Protokolle Tutorentreffen 2014-10-14 und 2014-10-22 mit Latex
+* Mo, 27.10.14 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
+* Mo, 27.10.14 19:30 - 02:30: Überarbeiten aller Protokolle; Erstellung des Sitzungsprotokolls Gruppentreffen 2014-10-27 mit Latex; Überarbeitung des fertigen Projektplanes mit Latex; Grundlegende Überarbeitung des Use-Case-Diagrammes und der Anwendungsfälle
+* ''' Bisheriger Gesamtaufwand: 36,5 h'''
 
 == Maximilian Dühr ==
 
