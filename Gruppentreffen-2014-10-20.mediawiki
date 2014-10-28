@@ -1,6 +1,0 @@
-====  Protokoll des 20.10.2014 13:30-15:30 ====
-
-*Einrichtung der Programmierumgebung(Eclipse) und des Frameworks(Salespoint)
-*Git Repository mit FusionForge verbinden
-*Rollen- und Aufgabenverteilung
-*Vorbereitung und Absprache des Use-Case-Diagrammes
