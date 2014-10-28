@@ -36,8 +36,8 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 |-
 | Oktober
 | ---
-| [[Tutorentreffen 2014-10-14]]
-| [[Tutorentreffen 2014-10-22]]
+| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2014-10-14.pdf Tutorentreffen 2014-10-14]
+| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2014-10-22.pdf Tutorentreffen 2014-10-22]
 | [[Tutorentreffen 2014-10-29]]
 | ---
 |-
