@@ -23,13 +23,13 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 == Maximilian Dühr ==
 
 == Christoph Kepler ==
-* Fr, 17.10.14, 0735 - 0940: Inbetriebnahme der Website, Einrichtung von Fusionforge
-* So, 19.10.14, 0900 - 1110: Eclipse, STS, Maven, Salespoint
-* So, 19.10.14, 1600 - 1725: Hilfe bei Einrichtung von Git
-* Mo, 20.10.14, 1330 - 1530: Gruppentreffen (siehe Protokoll)
-* Di, 21.10.14, 0945 - 1020: Update der Website mit allen nötigen Inhalten, Schaltung der Domain-Weiterleitung
-* Di, 21.10.14, 1450 - 1620: Update der Website mit allen nötigen Inhalten
-* Mi, 22.10.14, 1830 - 1900: Tutorentreffen (siehe Protokoll)
-* Fr, 24.10.14, 2030 - 2330: Einrichtung Github Repository, Übertragung der Daten aus 
-* So, 26.10.14, 0720 - 1130: Einrichtung public Repository
-* So, 26.10.14, 1540 - 1930: STS for Linux Probleme, ZURB Magic for the Website
+* Fr, 17.10.14 0735 - 0940: Inbetriebnahme der Website, Einrichtung von Fusionforge
+* So, 19.10.14 0900 - 1110: Eclipse, STS, Maven, Salespoint
+* So, 19.10.14 1600 - 1725: Hilfe bei Einrichtung von Git
+* Mo, 20.10.14 1330 - 1530: Gruppentreffen (siehe Protokoll)
+* Di, 21.10.14 0945 - 1020: Update der Website mit allen nötigen Inhalten, Schaltung der Domain-Weiterleitung
+* Di, 21.10.14 1450 - 1620: Update der Website mit allen nötigen Inhalten
+* Mi, 22.10.14 1830 - 1900: Tutorentreffen (siehe Protokoll)
+* Fr, 24.10.14 2030 - 2330: Einrichtung Github Repository, Übertragung der Daten aus FusionForge
+* So, 26.10.14 0720 - 1130: Einrichtung public Repository im GitHub
+* So, 26.10.14 1540 - 1930: STS for Linux Probleme, ZURB Magic for the Website
