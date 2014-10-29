@@ -5,9 +5,9 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 == Philipp Jäschke ==
 
 == Till Köhler ==
-* Fr, 17.10.14, 17:15 - 19:15: Teamtreffen (siehe Protokoll)
+* Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
 * So, 19.10.14, 13:00 - 18:00: Download/Installation/Einrichtung von Spring Tool Suite, Maven, Git und GitHub for Windows; Grobentwurf Anwendungsfalldiagramm
-* Mo, 20.10.14, 13:30 - 15:30: Teamtreffen (siehe Protokoll)
+* Mo, 20.10.14, 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
 * Mo, 20.10.14, 19:00 - 19:30: Download/Installation/Einrichtung von Salespoint Framework und MagicDraw
 * Mi, 22.10.14, 13:00 - 14:30: Feinentwurf Anwendungsfalldiagramm
 * Mi, 22.10.14, 18:30 - 19:30: Tutorentreffen (siehe Protokoll)
@@ -26,7 +26,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Fr, 17.10.14, 0735 - 0940: Inbetriebnahme der Website, Einrichtung von Fusionforge
 * So, 19.10.14, 0900 - 1110: Eclipse, STS, Maven, Salespoint
 * So, 19.10.14, 1600 - 1725: Hilfe bei Einrichtung von Git
-* Mo, 20.10.14, 1330 - 1530: Teamtreffen (siehe Protokoll)
+* Mo, 20.10.14, 1330 - 1530: Gruppentreffen (siehe Protokoll)
 * Di, 21.10.14, 0945 - 1020: Update der Website mit allen nötigen Inhalten, Schaltung der Domain-Weiterleitung
 * Di, 21.10.14, 1450 - 1620: Update der Website mit allen nötigen Inhalten
 * Mi, 22.10.14, 1830 - 1900: Tutorentreffen (siehe Protokoll)
