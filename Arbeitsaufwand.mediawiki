@@ -3,6 +3,15 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 == Philipp Waack ==
 
 == Philipp Jäschke ==
+* Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
+* So, 19.10.14, 17:00 - 20:00: Einrichtung der Software (STS, Maven Git) und erster Entwurf Anwendungsfalldiagramm
+* Mo, 20.10.14, 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
+* Mi, 22.10.14, 18:30 - 19:30: Tutorentreffen (siehe Protokoll)
+* Do, 23.10.14, 18:30 - 20:00: Einrichtung der Software auf dem Laptop
+* So, 27.10.14, 15:00 - 20:00: Einarbeitung Git, MagigDraw, erste Ausarbeitungen der Sequenzdiagramme
+* Mo, 27.10.14, 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
+* Mi, 29.10.14, 11:00 - 12:15: Tutorentreffen (siehe Protokoll)
+* Mi, 29.10.14, 18:45 - 19:45: Ausarbeitung Sequenzdiagramme
 
 == Till Köhler ==
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
