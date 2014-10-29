@@ -18,7 +18,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 27.10.14 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
 * Mo, 27.10.14 19:30 - 02:30: Überarbeiten aller Protokolle; Erstellung des Sitzungsprotokolls Gruppentreffen 2014-10-27 mit Latex; Überarbeitung des fertigen Projektplanes mit Latex; Grundlegende Überarbeitung des Use-Case-Diagrammes und der Anwendungsfälle
 * Mi, 29.10. 11:00 - 12:15: Tutorentreffen (siehe Protokoll)
-* ''' Bisheriger Gesamtaufwand: 37,75 h'''
+* ''' Bisheriger Gesamtaufwand: 37 h 45 min'''
 
 == Maximilian Dühr ==
 
