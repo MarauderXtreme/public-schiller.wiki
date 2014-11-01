@@ -26,8 +26,8 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * So, 26.10.14 18:45 - 23:15: Erarbeitung und Erstellung der Protokolle Gruppntreffen 2014-10-17 und 2014-10-20 mit Latex; Erarbeitung und Erstellung der Protokolle Tutorentreffen 2014-10-14 und 2014-10-22 mit Latex
 * Mo, 27.10.14 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
 * Mo, 27.10.14 19:30 - 02:30: Überarbeiten aller Protokolle; Erstellung des Sitzungsprotokolls Gruppentreffen 2014-10-27 mit Latex; Überarbeitung des fertigen Projektplanes mit Latex; Grundlegende Überarbeitung des Use-Case-Diagrammes und der Anwendungsfälle
-* Mi, 29.10. 11:00 - 12:15: Tutorentreffen (siehe Protokoll)
-* Mi, 29.10. 15:15 - 16:00: Verbesserung der optischen Gliederung und Verlinkung im GitHub-Mediawiki; Erstellung des Sitzungsprotokolls Tutorentreffen 2014-10-29 mit Latex
+* Mi, 29.10.14 11:00 - 12:15: Tutorentreffen (siehe Protokoll)
+* Mi, 29.10.14 15:15 - 16:00: Verbesserung der optischen Gliederung und Verlinkung im GitHub-Mediawiki; Erstellung des Sitzungsprotokolls Tutorentreffen 2014-10-29 mit Latex
 * Sa, 01.11.14 11:30 - 12:30: Anpassung des Use-Case-Diagrammes an die Absprachen des letzten Tutorentreffens
 * ''' Bisheriger Gesamtaufwand: 39,5 h'''
 
