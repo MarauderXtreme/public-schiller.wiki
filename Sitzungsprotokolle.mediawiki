@@ -15,7 +15,7 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | ---
 |-
 | November
-| [[Gruppentreffen 2014-11-03]]
+| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-11-03.pdf Gruppentreffen 2014-11-03]
 | [[Gruppentreffen 2014-11-10]]
 | [[Gruppentreffen 2014-11-17]]
 | [[Gruppentreffen 2014-11-24]]
