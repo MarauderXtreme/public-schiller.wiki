@@ -49,7 +49,9 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 29.10.14 11:00 - 12:15: Tutorentreffen (siehe Protokoll)
 * Mi, 29.10.14 15:15 - 16:00: Verbesserung der optischen Gliederung und Verlinkung im GitHub-Mediawiki; Erstellung des Sitzungsprotokolls Tutorentreffen 2014-10-29 mit Latex
 * Sa, 01.11.14 11:30 - 12:30: Anpassung des Use-Case-Diagrammes an die Absprachen des letzten Tutorentreffens
-* ''' Bisheriger Gesamtaufwand: 39,5 h'''
+* Mo, 03.11.14 13:00 - 15:00: Gruppentreffen (siehe Protokoll)
+* Mo, 03.11.14 15:30 - 16:00: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-11-03 mit Latex
+* ''' Bisheriger Gesamtaufwand: 42 h'''
 
 == Maximilian Dühr ==
 * 17.10. - Teamtreffen wegen Krankheit versäumt
