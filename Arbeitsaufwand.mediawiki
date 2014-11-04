@@ -10,6 +10,14 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 20.10. - Teambesprechung - 13:00-14:30
 * 22.10. - Tutorbesprechung & Kundengespräch 18:30-19:30
 * 24.10. - Top-Level-Module - 15:45-16:30
+* 25.10. - Top-Level-Architektur/Kontextdiagramm/Analyseklassendiagramm - 18:00 - 22:00
+* 26.10. - Analyseklassendiagramm - 17:30 - 19:30
+* 27.10. - Top-Level-Architektur/Kontextdiagramm/Analyseklassendiagramm fertig stellen und hochladen - 9:30 - 10:30
+* 01.11. - 20:00 - 21:00 Analyseklassendiagramm anpassen
+* 02.11. - 17:00 - 20:30 GUI Storyboard entwerfen
+* 03.11. - 17:30 - 19:00 Analyseklassendiagramm mit allen Komponenten fertig stellen
+* 04.11. - 9:30 - 10:00 letzte Anpassungen an Analyse-Diagramme und hochladen
+
 
 == Philipp Jäschke ==
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
