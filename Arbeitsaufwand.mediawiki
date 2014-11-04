@@ -60,6 +60,14 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 22.10. - Tutorbesprechung & Kundengespräch 18:30 - 19:30
 * 25.10. - Top-Level-Architektur/Kontextdiagramm/Analyseklassendiagramm - 18:00 - 22:00
 * 26.10. - Analyseklassendiagramm - 17:30 - 19:30
+* 27.10. - Teambesprechung - 13:30-15:30
+* 28.10. - Tutorbesprechung - 11:00-12:15
+* 01.11. - Analyseklassendiagramm anpassen - 20:00-21:00
+* 02.11. - GUI Storyboard entwerfen - 17:00-20:30
+* 03.11. - Teambesprechung - ?
+* 04.11. - letzte Anpassungen an Analyse-Diagramme und hochladen - 9:30-10:00
+* 04.11. - Storyboard überarbeiten und statische Version als PDF Datei hochladen - 23:00-23:30
+
 
 == Christoph Kepler ==
 * Fr, 17.10.14 0735 - 0940: Inbetriebnahme der Website, Einrichtung von Fusionforge
