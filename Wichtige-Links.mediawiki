@@ -1,4 +1,5 @@
-Diese Übersichtsseite soll alle Links für den Schnellzugriff aufbewahren.
+Diese Übersichtsseite soll alle Links für den Schnellzugriff aufbewahren. Die verlinkten Dokumente stehen zum Download bereit.
 
+* [https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Aufgabenstellung.pdf Aufgabenstellung]
 * [https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Projektplan.pdf Projektplan]
 * [https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Storyboard.pdf Storyboard]
