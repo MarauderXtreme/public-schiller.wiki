@@ -80,3 +80,12 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Fr, 24.10.14 2030 - 2330: Einrichtung Github Repository, Übertragung der Daten aus FusionForge
 * So, 26.10.14 0720 - 1130: Einrichtung public Repository im GitHub
 * So, 26.10.14 1540 - 1930: STS for Linux Probleme, ZURB Magic for the Website
+* Mo, 27.10.14 1330 - 1530: Gruppentreffen (siehe Protokoll)
+* Mi, 29.10.14 1100 - 1215: Tutorentreffen (siehe Protokoll)
+* Do, 30.10.14 1750 - 1945: Pflichtenheft ausarbeiten
+* Sa, 01.11.14 0945 - 1120: Pflichtenheft bearbeiten
+* So, 02.11.14 0835 - 1055: STS Problem Fixing
+* Mo, 03.11.14 1300 - 1500: Gruppentreffen (siehe Protokoll)
+* Mo, 03.11.14 1620 - 1750: Pflichtenheft überarbeiten
+* Di, 04.11.14 0945 - 1020: Use-Case-Diagramm splitten
+* Di, 04.11.14 1355 - 1420: Erstmal letzte Änderungen am Pflichtenheft
