@@ -1,3 +1,4 @@
 Diese Übersichtsseite soll alle Links für den Schnellzugriff aufbewahren.
 
-* [[Anwendungsfälle]]
+* [https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Projektplan.pdf Projektplan]
+* [https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Storyboard.pdf Storyboard]
