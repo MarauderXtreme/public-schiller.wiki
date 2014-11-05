@@ -51,7 +51,9 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Sa, 01.11.14 11:30 - 12:30: Anpassung des Use-Case-Diagrammes an die Absprachen des letzten Tutorentreffens
 * Mo, 03.11.14 13:00 - 15:00: Gruppentreffen (siehe Protokoll)
 * Mo, 03.11.14 15:30 - 16:00: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-11-03 mit Latex
-* ''' Bisheriger Gesamtaufwand: 42 h'''
+* Mi, 05.11.14 11:00 - 12:00: Tutorentreffen (siehe Protokoll)
+* Mi, 05.11.14 14:30 - 15:30: Erstellung des Sitzungsprotokolls Tutorentreffen 2014-11-05 mit Latex
+* ''' Bisheriger Gesamtaufwand: 44 h'''
 
 == Maximilian Dühr ==
 * 17.10. - Teamtreffen wegen Krankheit versäumt
