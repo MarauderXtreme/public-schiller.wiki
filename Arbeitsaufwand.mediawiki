@@ -32,6 +32,11 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 27.10.14, 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
 * Mi, 29.10.14, 11:00 - 12:15: Tutorentreffen (siehe Protokoll)
 * Mi, 29.10.14, 18:45 - 19:45: Ausarbeitung Sequenzdiagramme
+* So, 02.11.14, 14:00 - 16:00: Ausarbeitung Sequenzdiagramme
+* Mo, 03.11.14, 13:00 - 15:00: Gruppentreffen (siehe Protokoll)
+* Mo, 03.11.14, 19:30 - 20:30: Verfeinerung der Sequenzdiagramme
+* Di, 04.11.14, 15:00 - 15:30: Fertigstellung der Sequenzdiagramme
+* Mi, 05.11.14, 11:00 - 12:00: Tutorentreffen
 
 == Till Köhler ==
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
