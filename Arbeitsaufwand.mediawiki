@@ -17,10 +17,17 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 28.10. - Tutorbesprechung - 11:00-12:15
 * 01.11. - Analyseklassendiagramm anpassen - 20:00-21:00
 * 02.11. - GUI Storyboard entwerfen - 17:00-20:30
-* 03.11. - Teambesprechung - ?
+* 03.11. - Teambesprechung - 13:00 - 15:00
 * 03.11. - Analyseklassendiagramm mit allen Komponenten fertig stellen - 17:30-19:00
 * 04.11. - letzte Anpassungen an Analyse-Diagramme und hochladen - 9:30-10:00
-
+* 05.11. - Tutorbesprechung - 11:00-12:00
+* 06.11. - Analyseklassendiagramm rekonstruieren - 20:00-21:00
+* 08.11. - Auseinandersetzung mit den Videoshop Hausaufgaben - 12:00-20:00
+* 10.11. - Teambesprechung - 13:15-14:45
+* 11.11. - Entwurfsklassendiagramm angefangen zu konstruieren - 19:00-21:00
+* 11.11. - GUI Beschreibungen und Einfügen in das Pflichtenheft - 21:30-22:15
+* 12.11. - Rohes Entwurfsklassendiagramm erstellt und online gestellt - 14:00-15:00
+* 12.11. - Auseinandersetzung mit den Videoshop Hausaufgaben - 15:30 - 18:00
 
 == Philipp Jäschke ==
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
