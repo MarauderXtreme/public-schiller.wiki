@@ -70,8 +70,9 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 10.11.14 13:15 - 14:45: Gruppentreffen (siehe Protokoll)
 * Mo, 10.11.14 15:15 - 15:45: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-11-10 mit Latex; Überarbeitung der Zustandsdiagramme
 * Mo, 10.11.14 20:00 - 20:30: Lösen von Aufgaben für den Videoshop
+* Mi, 12.11.14 11:15 - 12:15: Tutorentreffen (siehe Protokoll)
 * Mi, 12.11.14 16:00 - 16:30: Erstellung des Sitzungsprotokolls Tutorentreffen 2014-11-12 mit Latex
-* ''' Bisheriger Gesamtaufwand: 55 h'''
+* ''' Bisheriger Gesamtaufwand: 54,5 h'''
 
 == Maximilian Dühr ==
 * 17.10. - Teamtreffen wegen Krankheit versäumt
