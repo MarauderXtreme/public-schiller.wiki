@@ -73,7 +73,8 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 12.11.14 11:15 - 12:15: Tutorentreffen (siehe Protokoll)
 * Mi, 12.11.14 16:00 - 16:30: Erstellung des Sitzungsprotokolls Tutorentreffen 2014-11-12 mit Latex
 * Sa, 15.11.14 18:30 - 19:30: Überarbeiten der Anwendungsfälle und Akzeptanzfälle im Pflichtenheft
-* ''' Bisheriger Gesamtaufwand: 55,5 h'''
+* So, 16.11.14 16:00 - 19:00: Überarbeiten der Anwendungsfälle und Akzeptanzfälle im Pflichtenheft
+* ''' Bisheriger Gesamtaufwand: 58,5 h'''
 
 == Maximilian Dühr ==
 * 17.10. - Teamtreffen wegen Krankheit versäumt
