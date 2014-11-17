@@ -18,13 +18,13 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-11-03.pdf Gruppentreffen 2014-11-03]
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-11-10.pdf Gruppentreffen 2014-11-10]
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-11-17.pdf Gruppentreffen 2014-11-17]
-| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-11-24.pdf Gruppentreffen 2014-11-24]
+| [[Gruppentreffen 2014-11-24]]
 | ---
 |-
 | Dezember
-| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-12-01.pdf Gruppentreffen 2014-12-01]
-| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-12-08.pdf Gruppentreffen 2014-12-08]
-| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-12-15.pdf Gruppentreffen 2014-12-15]
+| [[Gruppentreffen 2014-12-01]]
+| [[Gruppentreffen 2014-12-08]]
+| [[Gruppentreffen 2014-12-15]]
 | Heiligabend
 | Silvester
 |}
