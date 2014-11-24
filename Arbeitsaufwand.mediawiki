@@ -90,6 +90,9 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 19.11.14 11:10 - 12:40: Tutorentreffen (siehe Protokoll)
 * Mi, 19.11.14 16:30 - 17:30: Erstellung der Ordnerstruktur für den Projektordner; Erstellung des Sitzungsprotokolls Tutorentreffen 2014-11-19 mit Latex
 * Do, 20.11.14 16:00 - 16:30: Bearbeitung des Anwendungsprototypen Benutzerverwaltung
+* So, 23.11.14 11:30 - 15:00: Bearbeitung des Anwendungsprototypen Benutzerverwaltung
+* Mo, 24.11.14 13:00 - 15:45: Gruppentreffen (siehe Protokoll)
+* Mo, 24.11.14 16:15 - 16:30: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-11-24 mit Latex
 
 == Maximilian Dühr ==
 * 17.10. - Teamtreffen wegen Krankheit versäumt
