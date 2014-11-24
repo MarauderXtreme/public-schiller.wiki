@@ -26,8 +26,17 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 10.11. - Teambesprechung - 13:15-14:45
 * 11.11. - Entwurfsklassendiagramm angefangen zu konstruieren - 19:00-21:00
 * 11.11. - GUI Beschreibungen und Einfügen in das Pflichtenheft - 21:30-22:15
+* 12.11. - Tutorenbesprechung - 11:15-12:15
 * 12.11. - Rohes Entwurfsklassendiagramm erstellt und online gestellt - 14:00-15:00
-* 12.11. - Auseinandersetzung mit den Videoshop Hausaufgaben - 15:30 - 18:00
+* 12.11. - Auseinandersetzung mit den Videoshop Hausaufgaben - 15:30-18:00
+* 15.11. - Aufgabenbearbeitung des Videoshop-Projekts - 13:00-21:30
+* 16.11. - Entwurfsklassendiagramm überarbeitet - 13:00-18:00
+* 17.11. - Teambesprechung -  13:00-14:15
+* 17.11. - lokale Bearbeitung des Prototypen für das ArticleManagement - 19:30-22:00
+* 18.11. - Videoshop Aufgaben soweit wie möglich bearbeitet - 15:00-17:00
+* 18.11. - Fertigstellung lokaler Logik des Prototypen des ArticleManagements - 19:00-21:00
+* 19.11. - Tutorbesprechung - 11:10-12:40
+* 22.11. - Entwurfsklassendiagramm Feinschliff - 16:00-17:00
 
 == Philipp Jäschke ==
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
