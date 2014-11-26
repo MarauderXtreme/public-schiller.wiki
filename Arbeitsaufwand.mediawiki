@@ -14,7 +14,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 26.10. - Analyseklassendiagramm - 17:30-19:30
 * 27.10. - Teambesprechung - 13:30-15:30
 * 28.10. - Top-Level-Architektur/Kontextdiagramm/Analyseklassendiagramm fertig stellen und hochladen - 9:30 - 10:30
-* 28.10. - Tutorbesprechung - 11:00-12:15
+* 29.10. - Tutorbesprechung - 11:00-12:15
 * 01.11. - Analyseklassendiagramm anpassen - 20:00-21:00
 * 02.11. - GUI Storyboard entwerfen - 17:00-20:30
 * 03.11. - Teambesprechung - 13:00 - 15:00
@@ -46,7 +46,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 22.10.14, 18:30 - 19:30: Tutorentreffen (siehe Protokoll)
 * Do, 23.10.14, 18:30 - 20:00: Einrichtung der Software auf dem Laptop
 * So, 27.10.14, 15:00 - 20:00: Einarbeitung Git, MagigDraw, erste Ausarbeitungen der Sequenzdiagramme
-* Mo, 27.10.14, 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
+* Mo, 28.10.14, 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
 * Mi, 29.10.14, 11:00 - 12:15: Tutorentreffen (siehe Protokoll)
 * Mi, 29.10.14, 18:45 - 19:45: Ausarbeitung Sequenzdiagramme
 * So, 02.11.14, 14:00 - 16:00: Ausarbeitung Sequenzdiagramme
@@ -106,7 +106,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 25.10. - Top-Level-Architektur/Kontextdiagramm/Analyseklassendiagramm - 18:00 - 22:00
 * 26.10. - Analyseklassendiagramm - 17:30 - 19:30
 * 27.10. - Teambesprechung - 13:30-15:30
-* 28.10. - Tutorbesprechung - 11:00-12:15
+* 29.10. - Tutorbesprechung - 11:00-12:15
 * 01.11. - Analyseklassendiagramm anpassen - 20:00-21:00
 * 02.11. - GUI Storyboard entwerfen - 17:00-20:30
 * 03.11. - Teambesprechung - ?
