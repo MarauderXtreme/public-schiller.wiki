@@ -1,6 +1,7 @@
 Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 
 == Philipp Waack ==
+* 14.10. - Tutorbesprechung & Kundengespräch - 17:30 - 18:00
 * 16.10. - Projektverlauf erstellen - 12:00-13:30
 * 17.10. - Projektverlauf erstellen - 15:00-16:00
 * 17.10. - Teambesprechung - 17:15-20:00
@@ -40,6 +41,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 24.11. - Teambesprechung - 13:00-...
 
 == Philipp Jäschke ==
+* Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
 * So, 19.10.14, 17:00 - 20:00: Einrichtung der Software (STS, Maven Git) und erster Entwurf Anwendungsfalldiagramm
 * Mo, 20.10.14, 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
@@ -56,6 +58,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 05.11.14, 11:00 - 12:00: Tutorentreffen
 
 == Till Köhler ==
+* Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
 * So, 19.10.14, 13:00 - 18:00: Download/Installation/Einrichtung von Spring Tool Suite, Maven, Git und GitHub for Windows; Grobentwurf Anwendungsfalldiagramm
 * Mo, 20.10.14, 13:30 - 15:30: Gruppentreffen (siehe Protokoll)
@@ -99,22 +102,23 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 26.11.14 09:30 - 10:15: Behebung von Fehlern in den Anwendungsprototypen
 
 == Maximilian Dühr ==
-* 17.10. - Teamtreffen wegen Krankheit versäumt
+* 14.10. - Tutorbesprechung & Kundengespräch - 17:30 - 18:00
 * 18.10. - Software einrichten 16:00 - 18:30
-* 20.10. - Teambesprechung - 13:00-14:30
+* 20.10. - Teambesprechung - 13:00 - 14:30
 * 22.10. - Tutorbesprechung & Kundengespräch 18:30 - 19:30
 * 25.10. - Top-Level-Architektur/Kontextdiagramm/Analyseklassendiagramm - 18:00 - 22:00
 * 26.10. - Analyseklassendiagramm - 17:30 - 19:30
-* 27.10. - Teambesprechung - 13:30-15:30
-* 29.10. - Tutorbesprechung - 11:00-12:15
-* 01.11. - Analyseklassendiagramm anpassen - 20:00-21:00
-* 02.11. - GUI Storyboard entwerfen - 17:00-20:30
-* 03.11. - Teambesprechung - ?
-* 04.11. - letzte Anpassungen an Analyse-Diagramme und hochladen - 9:30-10:00
-* 04.11. - Storyboard überarbeiten und statische Version als PDF Datei hochladen - 23:00-23:30
+* 27.10. - Teambesprechung - 13:30 - 15:30
+* 29.10. - Tutorbesprechung - 11:00 - 12:15
+* 01.11. - Analyseklassendiagramm anpassen - 20:00 - 21:00
+* 02.11. - GUI Storyboard entwerfen - 17:00 - 20:30
+* 03.11. - Teambesprechung - 13:00 - 15:00
+* 04.11. - letzte Anpassungen an Analyse-Diagramme und hochladen - 9:30 - 10:00
+* 04.11. - Storyboard überarbeiten und statische Version als PDF Datei hochladen - 23:00 - 23:30
 
 
 == Christoph Kepler ==
+* Di, 14.10.14 1730 - 1800: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14 0735 - 0940: Inbetriebnahme der Website, Einrichtung von Fusionforge
 * So, 19.10.14 0900 - 1110: Eclipse, STS, Maven, Salespoint
 * So, 19.10.14 1600 - 1725: Hilfe bei Einrichtung von Git
