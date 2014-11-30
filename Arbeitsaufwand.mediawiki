@@ -56,6 +56,20 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 03.11.14, 19:30 - 20:30: Verfeinerung der Sequenzdiagramme
 * Di, 04.11.14, 15:00 - 15:30: Fertigstellung der Sequenzdiagramme
 * Mi, 05.11.14, 11:00 - 12:00: Tutorentreffen
+* So, 09.11.14, 16:00 - 17:00: Ausarbeitung Zustandsdiagramm
+* So, 09.11.14, 19:00 - 01:00: Einarbeitung in Videoshop + Lösung Aufgabe 1
+* Mo, 10.11.14, 13:15 - 14:45; Gruppentreffen (siehe Protokoll)
+* Mo, 10.11.14, 22:00 - 23:30: Lösung Aufgabe 5 vom Videoshop
+* Di, 11.11.14, 18:00 - 19:00: Lösung Aufgabe 2 vom Videoshop
+* Mi, 12.11.14, 11:15 - 12:15: Tutorentreffen (siehe Protokoll)
+* Mo, 17.11.14, 13:00 - 14:15: Gruppentreffen (siehe Protokoll)
+* Mi, 19.11.14, 11:10 - 12:40: Tutorentreffen
+* So, 23.11.14, 17:00 - 22:00: Arbeit am Prototyp
+* Mo, 24.11.14, 13:00 - 16:30: Gruppentreffen + Arbeit am Prototyp
+* Di, 25.11.14, 18:00 - 00:00: Arbeit am Prototyp + Vorbereitung Zwischenpräsentation
+* Mi, 26.11.14, 10:15 - 11:00: Vorbesprechung zur Zwischenpräsentation
+* Mi, 26.11.14, 11:10 - 12:00: Zwischenpräsentation
+* So, 30.11.14, 19:00 - 20:00: Update auf Spring RELEASE Version und überarbeitung des Warenkorb
 
 == Till Köhler ==
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
