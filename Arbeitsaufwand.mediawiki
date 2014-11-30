@@ -95,7 +95,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Do, 20.11.14 16:00 - 16:30: Bearbeitung des Anwendungsprototypen Benutzerverwaltung
 * So, 23.11.14 11:30 - 15:00: Bearbeitung des Anwendungsprototypen Benutzerverwaltung
 * Mo, 24.11.14 13:00 - 15:45: Gruppentreffen (siehe Protokoll)
-* Mo, 24.11.14 16:00 - 16:30: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-11-24 mit Latex
+* Mo, 24.11.14 16:15 - 16:30: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-11-24 mit Latex
 * Mo, 24.11.14 20:00 - 00:00: Bearbeitung der Anwendungsprototypen Benutzerverwaltung und Login/Registrierung; Verbesserung der Test-GUI für die Anwendungsprototypen
 * Di, 25.11.14 13:30 - 19:00: Gemeinsames Programmieren: Fertigstellung der Anwendungsprototypen und Überarbeitung der Test-GUI für die Anwendungsprototypen
 * Di, 25.11.14 23:30 - 00:00: Behebung von Fehlern in den Anwendungsprototypen
