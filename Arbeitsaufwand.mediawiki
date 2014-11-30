@@ -138,20 +138,29 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 03.11.14 1620 - 1750: Pflichtenheft überarbeiten
 * Di, 04.11.14 0945 - 1020: Use-Case-Diagramm splitten
 * Di, 04.11.14 1355 - 1420: Erstmal letzte Änderungen am Pflichtenheft
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
-* Di, 04.11.14
+* Mi, 05.11.14 1100 - 1200: Tutorentreffen (siehe Protokoll)
+* Do, 06.11.14
+* Fr, 07.11.14
+* Sa, 08.11.14
+* So, 09.11.14
+* Mo, 10.11.14 1315 - 1445: Gruppentreffen (siehe Protokoll)
+* Di, 11.11.14
+* Mi, 12.11.14 1115 - 1215: Tutorentreffen (siehe Protokoll)
+* Do, 13.11.14
+* Fr, 14.11.14
+* Sa, 15.11.14
+* So, 16.11.14
+* Mo, 17.11.14 1300 - 1415: Gruppentreffen (siehe Protokoll)
+* Mo, 17.11.14 1510 - 2: GUI Wiederherstellung
+* Di, 18.11.14
+* Mi, 19.11.14 1110 - 1240: Tutorentreffen (siehe Protokoll)
+* Do, 20.11.14
+* Fr, 21.11.14
+* Sa, 22.11.14
+* So, 23.11.14 0925 - 1210: Login/Logout
+* Mo, 24.11.14 1300 - 1545: Gruppentreffen (siehe Protokoll)
+* Di, 25.11.14 1330 - 1900: Gemeinsames Programmieren: Fertigstellung der Anwendungsprototypen und Überarbeitung der Test-GUI für die Anwendungsprototypen
+* Di, 25.11.14 2040 - 0125: Behebung von Fehlern in den Anwendungsprototypen, Überarbeitung GUI
+* Mi, 26.11.14 0825 - 1015: Letzte Verbesserungen
+* Mi, 26.11.14 1110 - 1200: Zwischenpräsentation
+* So, 30.11.14 0810 - 1355: Arbeit, Verfeinerung GUI
