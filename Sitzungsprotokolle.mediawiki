@@ -25,6 +25,8 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | [[Gruppentreffen 2014-12-15]]
 | Weihnachtsferien
 |-
+| colspan="6" align="center" | '''2015'''
+|-
 | Januar
 | [[Gruppentreffen 2015-01-05]]
 | [[Gruppentreffen 2015-01-12]]
@@ -54,6 +56,8 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | [[Tutorentreffen 2014-12-10]]
 | [[Tutorentreffen 2014-12-17]]
 | Weihnachtsferien
+|-
+| colspan="6" align="center" | '''2015'''
 |-
 | Januar
 | [[Tutorentreffen 2015-01-07]]
