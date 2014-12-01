@@ -22,7 +22,7 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | ---
 |-
 | Dezember
-| [[Gruppentreffen 2014-12-01]]
+| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-12-01.pdf Gruppentreffen 2014-12-01]
 | [[Gruppentreffen 2014-12-08]]
 | [[Gruppentreffen 2014-12-15]]
 | Heiligabend
@@ -45,7 +45,7 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2014-11-05.pdf Tutorentreffen 2014-11-05]
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2014-11-12.pdf Tutorentreffen 2014-11-12]
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2014-11-19.pdf Tutorentreffen 2014-11-19]
-| Zwischenpräsentation 2014-11-26
+| [https://github.com/MarauderXtreme/public-schiller/blob/master/zwischenpraesentation/Zwischenpraesentation.pdf Zwischenpräsentation 2014-11-26]
 | ---
 |-
 | Dezember
