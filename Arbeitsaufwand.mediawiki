@@ -116,6 +116,8 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 26.11.14 09:30 - 10:15: Behebung von Fehlern in den Anwendungsprototypen
 * So, 30.11.14 16:30 - 18:30: Bearbeitung der Registrierung und der Benutzerverwaltung
 * So, 30.11.14 23:45 - 00:30: Bearbeitung der Benutzerverwaltung
+* Mo, 01.12.14 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
+* Mo, 01.12.14 14:15 - 14:30: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-12-01 mit Latex
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
