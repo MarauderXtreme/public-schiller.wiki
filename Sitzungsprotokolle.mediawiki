@@ -41,7 +41,7 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2014-11-05.pdf Tutorentreffen 2014-11-05]
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2014-11-12.pdf Tutorentreffen 2014-11-12]
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2014-11-19.pdf Tutorentreffen 2014-11-19]
-| [https://github.com/MarauderXtreme/public-schiller/blob/master/zwischenpraesentation/Zwischenpraesentation.pdf Zwischen-präsentation 2014-11-26]
+| [https://github.com/MarauderXtreme/public-schiller/blob/master/zwischenpraesentation/Zwischenpraesentation.pdf Zwischenpräsentation 2014-11-26]
 |-
 | Dezember
 | [[Tutorentreffen 2014-12-03]]
