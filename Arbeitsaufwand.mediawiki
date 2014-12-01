@@ -38,7 +38,15 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 18.11. - Fertigstellung lokaler Logik des Prototypen des ArticleManagements - 19:00-21:00
 * 19.11. - Tutorbesprechung - 11:10-12:40
 * 22.11. - Entwurfsklassendiagramm Feinschliff - 16:00-17:00
-* 24.11. - Teambesprechung - 13:00-...
+* 24.11. - Teambesprechung - 13:00-15:45
+* 24.11. - Bearbeitung des Prototypen - einbinden in Gruppenprojekt für den Prototypen, erweitern des eigenen Projekts um Salespointframework und Spring, umschreiben des Prototypen - 18:00-20:30
+* 24.11. - Planung zur Strukturierung der Zwischenpräsentation - 20:30-21:00
+* 25.11. - Bearbeitung des Prototypen, einbinden in die GUI und lauffähig machen, Controller um Funktionalitäten erweitern, Fertigstellung der Anwendungsprototypen für die Präsentation - 10:00-16:00
+* 25.11. - Vorbereitung der Präsentation - 16:30-19:00
+* 26.11. - Vorbesprechung zur Zwischenpräsentation - 10:15-11:00
+* 26.11. - Zwischenpräsentation - 11:10-12:40
+* 01.12. - Gruppentreffen - 13:00-14:00
+* 01.12. - Hinzufügen und Bearbeitung einer neuen Version des Entwurfsklassendiagramms für die Implementierungsphase - 18:00-18:30
 
 == Philipp Jäschke ==
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
