@@ -68,7 +68,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 24.11.14, 13:00 - 16:30: Gruppentreffen + Arbeit am Prototyp
 * Di, 25.11.14, 18:00 - 00:00: Arbeit am Prototyp + Vorbereitung Zwischenpräsentation
 * Mi, 26.11.14, 10:15 - 11:00: Vorbesprechung zur Zwischenpräsentation
-* Mi, 26.11.14, 11:10 - 12:00: Zwischenpräsentation
+* Mi, 26.11.14, 11:10 - 12:40: Zwischenpräsentation
 * So, 30.11.14, 19:00 - 20:00: Update auf Spring RELEASE Version und überarbeitung des Warenkorb
 
 == Till Köhler ==
@@ -114,6 +114,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Di, 25.11.14 13:30 - 19:00: Gemeinsames Programmieren: Fertigstellung der Anwendungsprototypen und Überarbeitung der Test-GUI für die Anwendungsprototypen
 * Di, 25.11.14 23:30 - 00:00: Behebung von Fehlern in den Anwendungsprototypen
 * Mi, 26.11.14 09:30 - 10:15: Behebung von Fehlern in den Anwendungsprototypen
+* Mi, 26.11.14 11:10 - 12:40: Zwischenpräsentation
 * So, 30.11.14 16:30 - 18:30: Bearbeitung der Registrierung und der Benutzerverwaltung
 * So, 30.11.14 23:45 - 00:30: Bearbeitung der Benutzerverwaltung
 * Mo, 01.12.14 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
@@ -180,5 +181,5 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Di, 25.11.14 1330 - 1900: Gemeinsames Programmieren: Fertigstellung der Anwendungsprototypen und Überarbeitung der Test-GUI für die Anwendungsprototypen
 * Di, 25.11.14 2040 - 0125: Behebung von Fehlern in den Anwendungsprototypen, Überarbeitung GUI
 * Mi, 26.11.14 0825 - 1015: Letzte Verbesserungen
-* Mi, 26.11.14 1110 - 1200: Zwischenpräsentation
+* Mi, 26.11.14 1110 - 1240: Zwischenpräsentation
 * So, 30.11.14 0810 - 1355: Arbeit, Verfeinerung GUI
