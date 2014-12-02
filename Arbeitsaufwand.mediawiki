@@ -128,6 +128,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 01.12.14 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
 * Mo, 01.12.14 14:15 - 14:30: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-12-01 mit Latex
 * Mo, 01.12.14 20:00 - 24:00: Bearbeitung der Benutzerverwaltung; Einfügen von JavaDoc; Erstellung einer Excel-Tabelle zur statistischen Auswertung der Arbeitszeiten
+* Di, 01.12.14 16:00 - 18:30: Bearbeitung der Benutzerverwaltung
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
