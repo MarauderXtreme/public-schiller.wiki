@@ -127,7 +127,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * So, 30.11.14 23:45 - 00:30: Bearbeitung der Benutzerverwaltung
 * Mo, 01.12.14 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
 * Mo, 01.12.14 14:15 - 14:30: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-12-01 mit Latex
-* Mo, 01.12.14 20:00 - 24:00: Bearbeitung der Benutzerverwaltung; Einfügen von JavaDoc; Erstellung einer Excel-Tabelle zur statistischen Auswertung der Arbeitszeiten
+* Mo, 01.12.14 20:00 - 00:00: Bearbeitung der Benutzerverwaltung; Einfügen von JavaDoc; Erstellung einer Excel-Tabelle zur statistischen Auswertung der Arbeitszeiten
 * Di, 02.12.14 16:00 - 18:30: Bearbeitung der Benutzerverwaltung
 * Mi, 03.12.14 11:15 - 12:30: Tutorentreffen (siehe Protokoll)
 * Mi, 03.12.14 15:00 - 15:15: Erstellung des Sitzungsprotokolls Tutorentreffen 2014-12-03 mit Latex
