@@ -47,6 +47,9 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 26.11. - Zwischenpräsentation - 11:10-12:40
 * 01.12. - Gruppentreffen - 13:00-14:00
 * 01.12. - Hinzufügen und Bearbeitung einer neuen Version des Entwurfsklassendiagramms für die Implementierungsphase - 18:00-18:30
+* 02.12. - Bearbeitung des ArticleManagements: Hinzufügen der Funktionalitäten für das Entfernen eines Artikels, das Aufstocken und das Entfernen von Lagerbeständen, Hinzufügen von Attributen für Artikel außerdem für spezifische Artikel, Erweitern der Artikel hinzufügen Funktion - 18:30-22:00
+* 03.12. - Tutorbesprechung - 11:15-12:30
+* 03.12. - Bearbeitung des ArticleManagements: Hinzufügen der Verwaltungen für Alle Artikel, Dvds und Cds - 18:00 - 20:00
 
 == Philipp Jäschke ==
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
