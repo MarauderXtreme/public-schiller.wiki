@@ -135,6 +135,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 03.12.14 11:15 - 12:30: Tutorentreffen (siehe Protokoll)
 * Mi, 03.12.14 15:00 - 15:15: Erstellung des Sitzungsprotokolls Tutorentreffen 2014-12-03 mit Latex
 * Mi, 03.12.14 20:00 - 00:00: Bearbeitung der Registrierung
+* So, 07.12.14 12:30 - 19:30: Bearbeitung der Registrierung und der Benutzerverwaltung
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
