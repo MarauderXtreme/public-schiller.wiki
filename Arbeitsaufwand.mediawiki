@@ -174,13 +174,11 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Di, 04.11.14 0945 - 1020: Use-Case-Diagramm splitten
 * Di, 04.11.14 1355 - 1420: Erstmal letzte Änderungen am Pflichtenheft
 * Mi, 05.11.14 1100 - 1200: Tutorentreffen (siehe Protokoll)
-* Sa, 08.11.14
-* So, 09.11.14
+* So, 09.11.14 0925 - 1555: Bearbeitung videoshop Aufgaben
 * Mo, 10.11.14 1315 - 1445: Gruppentreffen (siehe Protokoll)
-* Di, 11.11.14
-* Mi, 12.11.14 1115 - 1215: Tutorentreffen (siehe Protokoll)
-* Sa, 15.11.14 0855 - 1925 GUI Verfeinerung
-* So, 16.11.14 0825 - 0905 GUI Verfeinerung
+* Di, 11.11.14 1410 - 1600: Bearbeitung videoshop Aufgaben
+* Sa, 15.11.14 0855 - 1925: GUI Verfeinerung
+* So, 16.11.14 0825 - 0905: GUI Verfeinerung
 * Mo, 17.11.14 1300 - 1415: Gruppentreffen (siehe Protokoll)
 * Mo, 17.11.14 1510 - 2230: GUI Wiederherstellung
 * Di, 18.11.14 2100 - 0110: GUI Wiederherstelung, Schaltung der Domain
@@ -194,3 +192,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 26.11.14 0825 - 1015: Letzte Verbesserungen
 * Mi, 26.11.14 1110 - 1240: Zwischenpräsentation
 * So, 30.11.14 0810 - 1355: Arbeit, Verfeinerung GUI
+* Mo, 01.12.14 1300 - 1400: Gruppentreffen (siehe Protokoll)
+* Di, 02.12.14 1500 - 1610: Arbeiten an der GUI
+* Mi, 03.12.14 1115 - 1230: Tutorentreffen (siehe Protokoll)
+* So, 07.12.14 0920 - 1130: Arbeiten an der GUI
