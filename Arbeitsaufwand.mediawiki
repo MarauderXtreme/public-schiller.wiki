@@ -168,6 +168,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 01.12. - Gruppentreffen - 13:00-14:00
 * 02.12. - Bearbeitung des CalendarManagement: Versuch, sortiermethode zu Implementieren 18:30-19:30
 * 03.12. - Tutorbesprechung - 11:15-12:30
+* 06.12. - Calendar umstrukturiert - 20:00-21:30
 
 == Christoph Kepler ==
 * Di, 14.10.14 1730 - 1800: Tutorentreffen (siehe Protokoll)
