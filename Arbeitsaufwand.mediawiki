@@ -150,9 +150,24 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 01.11. - Analyseklassendiagramm anpassen - 20:00-21:00
 * 02.11. - GUI Storyboard entwerfen - 17:00-20:30
 * 03.11. - Teambesprechung - 13:00-15:00
-* 04.11. - letzte Anpassungen an Analyse-Diagramme und hochladen - 9:30-10:00
-* 04.11. - Storyboard überarbeiten und statische Version als PDF Datei hochladen - 23:00-23:30
-
+* 05.11. - Tutorbesprechung - 11:00-12:00
+* 08.11. - Auseinandersetzung mit den Videoshop Hausaufgaben - 12:00-20:00
+* 10.11. - Teambesprechung - 13:15-14:45
+* 12.11. - Tutorenbesprechung - 11:15-12:15
+* 15.11. - Aufgabenbearbeitung des Videoshop-Projekts - 13:00-21:30
+* 16.11. - Entwurfsklassendiagramm überarbeitet - 13:00-18:00
+* 17.11. - Teambesprechung -  13:00-14:15
+* 17.11. - lokale Bearbeitung des Prototypen für das CalendarManagement - 17:00-19:30
+* 18.11. - Fertigstellung der Grundstruktur von CalendarManagement - 18:00-20:00
+* 19.11. - Tutorbesprechung - 11:10-12:40
+* 22.11. - Entwurfsklassendiagramm Feinschliff - 16:00-17:00
+* 24.11. - Teambesprechung - 13:00-15:45
+* 24.11. - Bearbeitung des Prototypen - einbinden in Gruppenprojekt für den Prototypen, erweitern des eigenen Projekts um Salespointframework und Spring, umschreiben des Prototypen - 18:00-20:30
+* 25.11. - Bearbeitung des Prototypen, einbinden in die GUI und lauffähig machen, Controller um Funktionalitäten erweitern, Fertigstellung der Anwendungsprototypen für die Präsentation - 10:00-16:00
+* 26.11. - Zwischenpräsentation - 11:10-12:40
+* 01.12. - Gruppentreffen - 13:00-14:00
+* 02.12. - Bearbeitung des CalendarManagement: Versuch, sortiermethode zu Implementieren 18:30-19:30
+* 03.12. - Tutorbesprechung - 11:15-12:30
 
 == Christoph Kepler ==
 * Di, 14.10.14 1730 - 1800: Tutorentreffen (siehe Protokoll)
