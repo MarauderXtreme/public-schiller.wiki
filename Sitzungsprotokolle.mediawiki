@@ -21,7 +21,7 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 |-
 | Dezember
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-12-01.pdf Gruppentreffen 2014-12-01]
-| [[Gruppentreffen 2014-12-08]]
+| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-12-08.pdf Gruppentreffen 2014-12-08]
 | [[Gruppentreffen 2014-12-15]]
 | Weihnachtsferien
 |-
