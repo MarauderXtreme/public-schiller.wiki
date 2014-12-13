@@ -28,4 +28,4 @@ Hier ist eine Übersicht über unsere interne Rollenverteilung zu finden.
 * [https://github.com/MDuehr Maximillian Dühr]
 
 === Operator ===
-* [ https://github.com/MarauderXtreme Christoph Kepler]
+* [https://github.com/MarauderXtreme Christoph Kepler]
