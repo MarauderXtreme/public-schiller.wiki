@@ -224,3 +224,8 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Di, 02.12.14 1500 - 1610: Arbeiten an der GUI
 * Mi, 03.12.14 1115 - 1230: Tutorentreffen (siehe Protokoll)
 * So, 07.12.14 0920 - 1130: Arbeiten an der GUI
+* Mo, 08.12.14 1300 - 1445: Gruppentreffen (siehe Protokoll)
+* Mi, 10.12.14 1105 - 1220: Tutorentreffen (siehe Protokoll)
+* Fr, 12.12.14 0720 - 1625: Weiterentwicklung GUI, Überarbeitung des Article Manager
+* Fr, 12.12.14 2345 - 0100: Überarbeitung der Registrierung
+* So, 14.12.14 1600 -     : Überarbeitung GUI, JS Form Validierung
