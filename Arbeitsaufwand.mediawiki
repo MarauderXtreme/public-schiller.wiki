@@ -152,6 +152,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 10.12.14 14:30 - 19:00: Fertigstellung der Registrierung; Bearbeitung der Benutzerverwaltung
 * Fr, 12.12.14 23:45 - 01:00: Überarbeitung der Registrierung
 * Sa, 13.12.14 10:15 - 10:45: Verschieben der Funktionalität vom UserController ins UserManagement
+* So, 14.12.14 22:00 - 00:00: Erzeugung des WAR-Files; Bearbeitung der Benutzerverwaltung
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
