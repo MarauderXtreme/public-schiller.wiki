@@ -236,5 +236,5 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Fr, 12.12.14 0720 - 1625: Weiterentwicklung GUI, Überarbeitung des Article Manager
 * Fr, 12.12.14 2345 - 0100: Überarbeitung der Registrierung
 * So, 14.12.14 1600 - 0100: Überarbeitung GUI, JS Form Validierung, PreAuthorize
-* Mo, 15.12.14 0940 - 1200: Überarbeitung GUI, JS Form Validierung
-* Mo, 15.12.14 1300 -     : Gruppentreffen (siehe Protokoll)
+* Mo, 15.12.14 0940 - 1230: Überarbeitung GUI, JS Form Validierung
+* Mo, 15.12.14 1310 -     : Gruppentreffen (siehe Protokoll)
