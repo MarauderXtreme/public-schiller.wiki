@@ -53,6 +53,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 8.12. - Teambesprechung - 13-00-14:45
 * 8.12. - Suche angefangen, Beschreibung, … hinzugefügt - 17:00-18:00/22:00-00:30
 * 9.12. - Kategorie,Bilder,Suche hinzugefügt - 13:00-17:00
+* 10.12. - Tutorbesprechung - 11:05-12:20
 * 11.12. - Validieren, Seiten machen für Edit/Add Article - 12:00-15:00
 * 13.12. - Fixen der Request Mappings, hinzufügen von Kategorien, Verbesserung der HTML Präsenz - 13:30-16:00
 * 14.12. - ArtlicleValidationForm erstellt, JavaDoc erstellt, Klassendiagramm aktualisiert - 11:00-17:00/18:30-20:30
@@ -187,6 +188,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 03.12. - Tutorbesprechung - 11:15-12:30
 * 06.12. - Calendar umstrukturiert - 20:00-21:30
 * 09.12. - Date anpassen, um sortierung zu ermöglichen (getYear, getMonth etc) 23:30-00:00
+* 10.12. - Tutorbesprechung - 11:05-12:20
 
 == Christoph Kepler ==
 * Di, 14.10.14 1730 - 1800: Tutorentreffen (siehe Protokoll)
