@@ -241,3 +241,4 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * So, 14.12.14 1600 - 0100: Überarbeitung GUI, JS Form Validierung, PreAuthorize
 * Mo, 15.12.14 0940 - 1230: Überarbeitung GUI, JS Form Validierung
 * Mo, 15.12.14 1310 - 1820: Gruppentreffen (siehe Protokoll)
+* Di, 16.12.14 1600 - 2110: Own Profile, Room Management
