@@ -155,6 +155,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Sa, 13.12.14 10:15 - 10:45: Verschieben der Funktionalität vom UserController ins UserManagement
 * So, 14.12.14 22:00 - 00:00: Erzeugung des WAR-Files; Bearbeitung der Benutzerverwaltung
 * Mo, 15.12.14 13:00 - 18:30: Gruppentreffen (siehe Protokoll); Gemeinsames Programmieren
+* Mo, 15.12.14 20:00 - 01:30: Bearbeitung der Benutzerverwaltung
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
