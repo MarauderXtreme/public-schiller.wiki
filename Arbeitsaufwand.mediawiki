@@ -160,6 +160,7 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 17.12.14 08:30 - 10:00: Bearbeitung der Benutzerverwaltung
 * Mi, 17.12.14 11:10 - 12:25: Tutorentreffen (siehe Protokoll)
 * Mi, 17.12.14 15:00 - 21:30: Bearbeitung der Benutzerverwaltung
+* Do, 18.12.14 09:00 - 09:45: Erstellung der Sitzungsprotokolle Gruppentreffen 2014-12-15 und Tutorentreffen 2014-12-17 mit Latex
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
