@@ -57,6 +57,16 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 11.12. - Validieren, Seiten machen für Edit/Add Article - 12:00-15:00
 * 13.12. - Fixen der Request Mappings, hinzufügen von Kategorien, Verbesserung der HTML Präsenz - 13:30-16:00
 * 14.12. - ArtlicleValidationForm erstellt, JavaDoc erstellt, Klassendiagramm aktualisiert - 11:00-17:00/18:30-20:30
+* 15.12. - Teambesprechung/Programmieren vom ArticleManagement/CategoryManagement - 13:00-19:30
+* 15.12. - Arbeiten am CategoryManagement 20:00-22:00
+* 16.12. - Bearbeitung der Validierung des ArticleManagements 11:00-16:30
+* 16.12. - Lernraum - 16:40-18:15
+* 16.12. - Bearbeitung des CategoryManagements, Validierung des Article-/CategoryManagements - 22:00-03:00
+* 17.12. - Tutorbesprechung - 11:10-12:25
+* 17.12. - Verbesserung der Validierung und der Funktionalitäten des Article- und CategoryManagements - 13:00-17:00/22:00-02:30
+* 19.12. - Ausmerzen von Fehlern, JavaDoc vervollständigen, Erste JUnit Tests schreiben - 16:30-22:30
+* 20.12. - Erweiterung der JUnit Tests - 18:00-21:00
+* 21.12. - Fertigstellung der JUnit-Tests - 15:00-21:30
 
 == Philipp Jäschke ==
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
