@@ -98,6 +98,30 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 26.11.14, 10:15 - 11:00: Vorbesprechung zur Zwischenpräsentation
 * Mi, 26.11.14, 11:10 - 12:40: Zwischenpräsentation
 * So, 30.11.14, 19:00 - 20:00: Update auf Spring RELEASE Version und überarbeitung des Warenkorb
+* Mo, 01.12.14, 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
+* Mo, 01.12.14, 21:00 - 24:00: Überarbeitung des Warenkorb
+* Mi, 03.12.13, 11:15 - 12:30: Turorentreffen (sieheProtokoll)
+* So, 07.12.14, 23:00 - 01:30: Überarbeitung des Warenkorb
+* Mo, 08.12.14, 13:00 - 14:15: Gruppentreffen (siehe Protokoll) + Überarbeitung des Warenkorb
+* Di, 09.12.14, 22:00 - 23:00: Überarbeitung des Warenkorb
+* Mi, 10.12.14, 11:05 - 12:20: Tutorentreffen (siehe Protokoll)
+* Mi, 10.12.14, 19:30 - 22:30: Überarbeitung des Warenkorb + OrderManagements
+* Sa, 13.12.14, 15:30 - 18:00: Überarbeitung des OrderManagements
+* So, 14.12.14, 22:00 - 01:30: Überarbeitung des OrderManagements
+* Mo, 15.12.14, 13:00 - 18:00: Gruppentreffen (siehe Protokoll) + Überarbeitung des Order/StatisticManagements
+* Mo, 15.12.14, 22:00 - 02:00: Überarbeitung des Order/StatisticManagements
+* Di, 16.12.14, 20:00 - 01:00: Überarbeitung des Order/StatisticManagements
+* Mi, 17.12.14, 11:10 - 12:40: Turorentreffen (siehe Protokoll)
+* Mi, 17.12.14, 12:40 - 16:40: Überarbeitung des Order/StatisticManagements + PDFCreator
+* Mi, 17.12.14, 21:00 - 02:00: Überarbeitung des Order/StatisticManagements + PDFCreator
+* Do, 18.12.14, 10:00 - 15:00: Überarbeitung des OrderManagements + PDFCreator
+* Do, 18.12.14, 21:00 - 06:00: Überarbeitung des OrderManagements + PDFCreator
+* Fr, 19:12.14, 12:30 - 00:00: Überarbeitung des PDFCreator
+* Sa, 20.12.14, 09:00 - 12:00: Day One Patch
+* Sa, 20.12.14, 15:00 - 22:00: JUnit Tests und Javadoc
+* So, 21.12.14, 15:00 - 00:30: JUnit Tests
+* Mo, 22.12.14, 12:00 - 12:30: Überlegung zur Implementierung des Kundenwunsches
+
 
 == Till Köhler ==
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
