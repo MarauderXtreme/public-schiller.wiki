@@ -288,3 +288,5 @@ Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 17.12.14 1110 - 1225: Tutorentreffen (siehe Protokoll)
 * Do, 18.12.14 1450 - 1500: Quickfixes
 * Fr, 19.12.14 0720 - 1800: Großes Backend GUI Update, kleinere Fixes für Article und Event Management
+* Fr, 19.12.14 1945 - 0000: Gelegentliche Hilfe beim Fertigstellen der Cross-Testing-App
+* Sa, 20.12.14 1400 - 1500: Suche nach geeigneter Date-Picker-Library und Hinzufügen
