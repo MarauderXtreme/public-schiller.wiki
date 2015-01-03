@@ -1,4 +1,4 @@
-Seite zum protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
+Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 
 == Philipp Waack ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
