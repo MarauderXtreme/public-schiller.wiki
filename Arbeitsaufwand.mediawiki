@@ -245,9 +245,9 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 17.12. - Raumauswahl und Eventerstellungs- Bugs bearbeitet und teilweise behoben 15:00-17:30
 * 19.12. - Stuhlanzahlparameter zu Räumen hinzugefügt 20:00-20:15
 * 20.12. - Bearbeitungen der Datumseingabe und der Speicherart der Daten 14:30-17:00
-* 21.12. - Bugfixes in den Klassen Raum und Datum
-* 22.12. - Schreiben und Überprüfen der Tests, Event entfernen und Raum entfernen zum interface hinzugefügt
-* 03.01. - Bearbeitene des Kundenwunsches - Sitzplatzbuchung per Knopfdruck hinzugefügt
+* 21.12. - Bugfixes in den Klassen Raum und Datum 22:10-22:40
+* 22.12. - Schreiben und Überprüfen der Tests, Event entfernen und Raum entfernen zum Interface hinzugefügt 19:00-21:30 
+* 03.01. - Bearbeitene des Kundenwunsches - Sitzplatzbuchung per Knopfdruck hinzugefügt 17:00-21:00
 
 == Christoph Kepler ==
 * Di, 14.10.14 1730 - 1800: Tutorentreffen (siehe Protokoll)
