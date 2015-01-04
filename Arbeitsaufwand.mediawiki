@@ -236,6 +236,9 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 06.12. - Calendar umstrukturiert - 20:00-21:30
 * 09.12. - Date anpassen, um sortierung zu ermöglichen (getYear, getMonth etc) 23:30-00:00
 * 10.12. - Tutorbesprechung - 11:05-12:20
+* 11.12. - Bearbeitung der Klasse Date, sodass das aktuelle Systemdatum auch erfragt werden kann
+* 13.12. - Bugfixes an der Calendar-Ansicht
+
 
 == Christoph Kepler ==
 * Di, 14.10.14 1730 - 1800: Tutorentreffen (siehe Protokoll)
