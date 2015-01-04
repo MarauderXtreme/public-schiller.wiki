@@ -236,8 +236,19 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 06.12. - Calendar umstrukturiert - 20:00-21:30
 * 09.12. - Date anpassen, um sortierung zu ermöglichen (getYear, getMonth etc) 23:30-00:00
 * 10.12. - Tutorbesprechung - 11:05-12:20
-* 11.12. - Bearbeitung der Klasse Date, sodass das aktuelle Systemdatum auch erfragt werden kann
-* 13.12. - Bugfixes an der Calendar-Ansicht
+* 11.12. - Bearbeitung der Klasse Date, sodass das aktuelle Systemdatum auch erfragt werden kann 20:00-21:00
+* 13.12. - Bugfixes an der Calendar-Ansicht 22:00-23:30
+* 16.12. - Interface zum hinzufuegen von Raeumen hinzugefuegt und angepasst 17:30-19:00
+* 17.12. - Raumauswahl bei Eventerstellung eingearbeitet 00:30-01:00
+* 17.12. - Raumauswahl und Eventerstellungs- Bugs bearbeitet und teilweise behoben 15:00-17:30
+* 19.12. - Stuhlanzahlparameter zu Räumen hinzugefügt 20:00-20:15
+* 20.12. - Bearbeitungen der Datumseingabe und der Speicherart der Daten 14:30-17:00
+* 21.12. - Bugfixes in den Klassen Raum und Datum
+* 22.12. - Schreiben und Überprüfen der Tests, Event entfernen und Raum entfernen zum interface hinzugefügt
+* 03.01. - Bearbeitene des Kundenwunsches - Sitzplatzbuchung per Knopfdruck hinzugefügt
+
+
+
 
 
 == Christoph Kepler ==
