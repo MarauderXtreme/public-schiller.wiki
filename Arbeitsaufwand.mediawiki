@@ -201,6 +201,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Fr, 02.01.14 17:00 - 18:00: Probleme beim Öffnen der WAR-Datei von Gruppe 16
 * Sa, 03.01.14 10:30 - 12:30: Probleme beim Öffnen der WAR-Datei von Gruppe 16
 * Sa, 03.01.14 15:00 - 18:00: Bearbeitung der Anwenderdokumentation
+* So, 04.01.14 12:00 - 15:30: Bearbeitung der Anwenderdokumentation
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
