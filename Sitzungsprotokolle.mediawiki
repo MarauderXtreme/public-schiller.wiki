@@ -28,7 +28,7 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | colspan="6" align="center" | '''2015'''
 |-
 | Januar
-| [[Gruppentreffen 2015-01-05]]
+| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-12-15.pdf Gruppentreffen 2015-01-05]
 | [[Gruppentreffen 2015-01-12]]
 | [[Gruppentreffen 2015-01-19]]
 | ---
