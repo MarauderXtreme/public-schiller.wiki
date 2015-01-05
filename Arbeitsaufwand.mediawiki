@@ -122,7 +122,6 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * So, 21.12.14, 15:00 - 00:30: JUnit Tests
 * Mo, 22.12.14, 12:00 - 12:30: Überlegung zur Implementierung des Kundenwunsches
 
-
 == Till Köhler ==
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
@@ -179,7 +178,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * So, 07.12.14 12:30 - 19:30: Bearbeitung der Registrierung und der Benutzerverwaltung
 * So, 07.12.14 23:30 - 00:15: Bearbeitung der Registrierung
 * Mo, 08.12.14 13:00 - 14:45: Gruppentreffen (siehe Protokoll)
-* Mo, 08.12.14 15:30 - 15:45: Erstellung des Sitzungsprotokolls Tutorentreffen 2014-12-08 mit Latex
+* Mo, 08.12.14 15:30 - 15:45: Erstellung des Sitzungsprotokolls Gruppentreffen 2014-12-08 mit Latex
 * Mo, 08.12.14 19:00 - 20:30: Bearbeitung der Registrierung
 * Di, 09.12.14 18:00 - 19:00: Bearbeitung der Registrierung
 * Mi, 10.12.14 11:05 - 12:20: Tutorentreffen (siehe Protokoll)
@@ -203,6 +202,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Sa, 03.01.14 15:00 - 18:00: Bearbeitung der Anwenderdokumentation
 * So, 04.01.14 12:00 - 15:30: Bearbeitung der Anwenderdokumentation
 * Mo, 05.01.14 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
+* Mo, 05.01.14 15:30 - 21:30: Erstellung des Sitzungsprotokolls Gruppentreffen 2015-01-05 mit Latex; Testen der WAR-Datei von Gruppe 16; Fixing der Bugs in der Nutzerverwaltung; Bearbeitung der Anwenderdokumentation
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
