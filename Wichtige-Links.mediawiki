@@ -3,3 +3,4 @@ Diese Übersichtsseite soll alle Links für den Schnellzugriff aufbewahren. Die 
 * [https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Aufgabenstellung.pdf Aufgabenstellung]
 * [https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Projektplan.pdf Projektplan]
 * [https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Storyboard.pdf Storyboard]
+* [https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/pflichtenheft.pdf Pflichtenheft]
