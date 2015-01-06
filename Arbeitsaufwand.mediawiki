@@ -197,12 +197,13 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Fr, 19.12.14 15:30 - 18:00: Erstellung der Testumgebung und des ersten JUnit-Tests
 * Fr, 19.12.14 23:00 - 23:45: Letzte kleinere Fixes; Erzeugung der WAR-Datei, Verpackung als ZIP und Upload
 * So, 21.12.14 12:00 - 18:00: Fertigstellung der JUnit-Tests
-* Fr, 02.01.14 17:00 - 18:00: Probleme beim Öffnen der WAR-Datei von Gruppe 16
-* Sa, 03.01.14 10:30 - 12:30: Probleme beim Öffnen der WAR-Datei von Gruppe 16
-* Sa, 03.01.14 15:00 - 18:00: Bearbeitung der Anwenderdokumentation
-* So, 04.01.14 12:00 - 15:30: Bearbeitung der Anwenderdokumentation
-* Mo, 05.01.14 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
-* Mo, 05.01.14 15:30 - 22:00: Erstellung des Sitzungsprotokolls Gruppentreffen 2015-01-05 mit Latex; Testen der WAR-Datei von Gruppe 16; Fixing der Bugs in der Nutzerverwaltung; Bearbeitung der Anwenderdokumentation
+* Fr, 02.01.15 17:00 - 18:00: Probleme beim Öffnen der WAR-Datei von Gruppe 16
+* Sa, 03.01.15 10:30 - 12:30: Probleme beim Öffnen der WAR-Datei von Gruppe 16
+* Sa, 03.01.15 15:00 - 18:00: Bearbeitung der Anwenderdokumentation
+* So, 04.01.15 12:00 - 15:30: Bearbeitung der Anwenderdokumentation
+* Mo, 05.01.15 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
+* Mo, 05.01.15 15:30 - 22:00: Erstellung des Sitzungsprotokolls Gruppentreffen 2015-01-05 mit Latex; Testen der WAR-Datei von Gruppe 16; Fixing der Bugs in der Nutzerverwaltung; Bearbeitung der Anwenderdokumentation
+* Di, 05.01.15 15:00 - 16:00: Fertigstellung des Testberichtes
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
