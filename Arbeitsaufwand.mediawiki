@@ -1,7 +1,7 @@
 Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 
 == Philipp Waack ==
-<b>Gesamt (Stand 28.12.14): </b>
+<b>Gesamt (Stand 28.12.14): 172,83 h</b>
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
 * 16.10. - Projektverlauf erstellen - 12:00-13:30
 * 17.10. - Projektverlauf erstellen - 15:00-16:00
@@ -70,6 +70,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 21.12. - Fertigstellung der JUnit-Tests - 15:00-21:30
 
 == Philipp Jäschke ==
+<b>Gesamt (Stand 28.12.14): 149,5 h</b>
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
 * So, 19.10.14, 17:00 - 20:00: Einrichtung der Software (STS, Maven Git) und erster Entwurf Anwendungsfalldiagramm
@@ -124,6 +125,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 22.12.14, 12:00 - 12:30: Überlegung zur Implementierung des Kundenwunsches
 
 == Till Köhler ==
+<b>Gesamt (Stand 04.01.15): 166,5 h</b>
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
 * So, 19.10.14, 13:00 - 18:00: Download/Installation/Einrichtung von Spring Tool Suite, Maven, Git und GitHub for Windows; Grobentwurf Anwendungsfalldiagramm
@@ -210,6 +212,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 06.01.15 13:30 - 14:00: Erstellung des Sitzungsprotokolls Tutorentreffen 2015-01-07 mit Latex
 
 == Maximilian Dühr ==
+<b>Gesamt (Stand 28.12.14): 95,25 h</b>
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
 * 18.10. - Software einrichten 16:00-18:30
 * 20.10. - Teambesprechung - 13:00-14:30
@@ -256,6 +259,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 03.01. - Bearbeitene des Kundenwunsches - Sitzplatzbuchung per Knopfdruck hinzugefügt 17:00-21:00
 
 == Christoph Kepler ==
+<b>Gesamt (Stand 28.12.14): 157,49 h</b>
 * Di, 14.10.14 1730 - 1800: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14 0735 - 0940: Inbetriebnahme der Website, Einrichtung von Fusionforge
 * So, 19.10.14 0900 - 1110: Eclipse, STS, Maven, Salespoint
