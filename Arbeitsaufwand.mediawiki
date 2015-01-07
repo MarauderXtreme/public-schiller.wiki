@@ -204,6 +204,9 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 05.01.15 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
 * Mo, 05.01.15 15:30 - 22:00: Erstellung des Sitzungsprotokolls Gruppentreffen 2015-01-05 mit Latex; Testen der WAR-Datei von Gruppe 16; Fixing der Bugs in der Nutzerverwaltung; Bearbeitung der Anwenderdokumentation
 * Di, 05.01.15 15:00 - 16:00: Fertigstellung des Testberichtes
+* Di, 05.01.15 17:00 - 19:30: Bearbeitung der Anwenderdokumentation; Kleinere Layout-Verbesserungen der Anwendung
+* Mi, 06.01.15 11:10 - 12:25: Tutorentreffen (siehe Protokoll)
+* Mi, 06.01.15 13:30 - 14:00: Erstellung des Sitzungsprotokolls Tutorentreffen 2015-01-07 mit Latex
 
 == Maximilian Dühr ==
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
