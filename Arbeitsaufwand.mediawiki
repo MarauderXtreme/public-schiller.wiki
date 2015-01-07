@@ -68,6 +68,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 19.12. - Ausmerzen von Fehlern, JavaDoc vervollständigen, Erste JUnit Tests schreiben - 16:30-22:30
 * 20.12. - Erweiterung der JUnit Tests - 18:00-21:00
 * 21.12. - Fertigstellung der JUnit-Tests - 15:00-21:30
+* 06.01. - Änderungen an den classes der Templates - 13:00-13:30
 
 == Philipp Jäschke ==
 <b>Gesamt (Stand 28.12.14): 149,5 h</b>
