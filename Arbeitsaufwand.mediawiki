@@ -68,10 +68,12 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 19.12. - Ausmerzen von Fehlern, JavaDoc vervollständigen, Erste JUnit Tests schreiben - 16:30-22:30
 * 20.12. - Erweiterung der JUnit Tests - 18:00-21:00
 * 21.12. - Fertigstellung der JUnit-Tests - 15:00-21:30
+* 05.01. - Teambesprechung - 13:00-14:00
 * 06.01. - Änderungen an den classes der Templates - 13:00-13:30
+* 07.01. - Tutorbesprechung - 11:10-12:25
 * 07.01  - JavaDoc Vervollständigt, Templates ändern, Entwurfsklassendiagramm anpassen, DataInitilizer aktualisieren - 22:00-23:45
 * 08.01. - Artikel hinzufügen, Annotation anpassen an Strings - 09:30-11:00
-* 10.01. - Artikel hinzufügen, Validation anpassen - 11:15-11:45
+* 10.01. - Artikel hinzufügen, Validation anpassen - 11:15-12:00
 
 == Philipp Jäschke ==
 <b>Gesamt (Stand 28.12.14): 149,5 h</b>
