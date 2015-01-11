@@ -217,7 +217,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 06.01.15 11:10 - 12:25: Tutorentreffen (siehe Protokoll)
 * Mi, 06.01.15 13:30 - 14:00: Erstellung des Sitzungsprotokolls Tutorentreffen 2015-01-07 mit Latex
 * Mi, 06.01.15 16:30 - 21:30: Zuschneiden der Screenshots für die Anwenderdokumentation; Fertigstellung der Anwenderdokumentation
-* So, 11.01.15 15:00 - 19:00: Aktualisierung des Entwurfs-Klassendiagrammes
+* So, 11.01.15 15:00 - 20:00: Aktualisierung des Entwurfs-Klassendiagrammes
 
 == Maximilian Dühr ==
 <b>Gesamt (Stand 28.12.14): 95,25 h</b>
