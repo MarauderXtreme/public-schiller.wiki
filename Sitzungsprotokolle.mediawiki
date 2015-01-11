@@ -30,7 +30,7 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | Januar
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/gruppentreffen/2014-12-15.pdf Gruppentreffen 2015-01-05]
 | [[Gruppentreffen 2015-01-12]]
-| [[Gruppentreffen 2015-01-19]]
+| ---
 | ---
 |}
 
@@ -62,6 +62,6 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 | Januar
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2015-01-07.pdf Tutorentreffen 2015-01-07]
 | [[Tutorentreffen 2015-01-14]]
-| [[Tutorentreffen 2015-01-21]]
+| ---
 | ---
 |}
