@@ -224,7 +224,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 12.01.15 21:00 - 21:15: Erstellung des Sitzungsprotokolls Gruppentreffen 2015-01-12 mit Latex
 
 == Maximilian Dühr ==
-<b>Gesamt (Stand 28.12.14): 95,25 h</b>
+<b>Gesamt (Stand 11.01.15): 103,5 h</b>
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
 * 18.10. - Software einrichten 16:00-18:30
 * 20.10. - Teambesprechung - 13:00-14:30
