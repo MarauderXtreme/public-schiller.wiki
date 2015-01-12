@@ -74,6 +74,8 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 07.01  - JavaDoc Vervollständigt, Templates ändern, Entwurfsklassendiagramm anpassen, DataInitilizer aktualisieren - 22:00-23:45
 * 08.01. - Artikel hinzufügen, Annotation anpassen an Strings - 09:30-11:00
 * 10.01. - Artikel hinzufügen, Validation anpassen - 11:15-12:00
+* 12.01. - Teambesprechung - 13:00-14:30
+* 12.01. - JavaDoc erweitert, Entwurfsklassendiagramm aktualisieren, Image Validation geändert - 16:30-18:00
 
 == Philipp Jäschke ==
 <b>Gesamt (Stand 28.12.14): 149,5 h</b>
