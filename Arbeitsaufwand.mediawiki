@@ -78,7 +78,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 12.01. - JavaDoc erweitert, Entwurfsklassendiagramm aktualisieren, Image Validation geändert - 16:30-18:00
 
 == Philipp Jäschke ==
-<b>Gesamt (Stand 28.12.14): 149,5 h</b>
+<b>Gesamt (Stand 11.01.15): 177,75 h</b>
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
 * So, 19.10.14, 17:00 - 20:00: Einrichtung der Software (STS, Maven Git) und erster Entwurf Anwendungsfalldiagramm
