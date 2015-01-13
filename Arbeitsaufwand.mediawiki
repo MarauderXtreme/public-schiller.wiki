@@ -271,7 +271,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 03.01. - Bearbeiten des Kundenwunsches - Sitzplatzbuchung per Knopfdruck hinzugefügt 17:00-21:00
 * 09.01. - Anpassung und Vorbereitung des Codes, sodass ein Event eine dauer innehaben kann 18:00-19:00
 * 11.01. - Events eine Dauer hinzugefügt und backend Logik programmiert, sodass nicht zwei Events zur selben Zeit im selben Raum hinzugefügt werden können, userinterface angepasst und Bugs behoben 23:30-03:45
-* 12.01. - Bugfixing aller bekannten Probleme im zusammenhand mit Kalender und Raummanagement 22:30-04:30
+* 12.01. - Bugfixing aller bekannten Probleme im Zusammenhang mit Kalender und Raummanagement 22:30-05:00
 
 == Christoph Kepler ==
 <b>Gesamt (Stand 11.01.14): 191,07 h</b>
