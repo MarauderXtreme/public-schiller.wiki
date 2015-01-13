@@ -234,7 +234,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * So, 11.01.15 15:00 - 20:00: Aktualisierung des Entwurfs-Klassendiagrammes
 * Mo, 12.01.15 13:00 - 15:00: Gruppentreffen (siehe Protokoll)
 * Mo, 12.01.15 21:00 - 21:15: Erstellung des Sitzungsprotokolls Gruppentreffen 2015-01-12 mit Latex
-* Di, 13.01.15 15:30 - 19:30: Erstellung einer Arbeitszeitenübersicht; Erstellung des Projekt-Abgabeordners; Exportieren der JavaDoc; Hilfe bei Fixings im Kalender
+* Di, 13.01.15 15:30 - 19:30: Erstellung einer Arbeitszeitenübersicht; Erstellung eines Projektberichtes; Erstellung des Projekt-Abgabeordners; Exportieren der JavaDoc; Hilfe bei Fixings im Kalender
 
 == Maximilian Dühr ==
 <b>Gesamt (Stand 11.01.15): 103,5 h</b>
