@@ -131,6 +131,18 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Sa, 20.12.14, 15:00 - 22:00: JUnit Tests und Javadoc
 * So, 21.12.14, 15:00 - 00:30: JUnit Tests
 * Mo, 22.12.14, 12:00 - 12:30: Überlegung zur Implementierung des Kundenwunsches
+* Sa, 03.12.14, 13:00 - 16:00: Implementierung des Kundenwunsch + Bugfix
+* Mo, 05.12.14, 13:00 - 14:00: Gruppentreffen (siehe Protokoll)
+* Mo, 05.12.14, 17:00 - 21:00: Überarbeitung Kundenwunsch + Crosstesting
+* Di, 06.12.14, 19:00 - 20:00: Bugfix
+* Mi, 07.12.14, 11:10 - 12:25: Tutorentreffen (siehe Protokoll)
+* Mi, 07.12.14, 18:00 - 22:00: Überarbeitung des Kundenwunsch
+* Do, 08.12.14, 20:00 - 00:00: Bugfix + Javadoc + löschen überflüssiger Codezeilen
+* Fr, 09.12.14, 19:00 - 21:00: Bugfix + Javadoc
+* So, 11.12.14, 15:00 - 23:00: Fertigstellung des Kundenwunsch + Implementierung der Einkaufspreise in die Statistik + Verschönerung der PDF + Bugfix
+* Mo, 12.12.14, 13:00 - 15:00: Gruppentreffen (siehe Protokoll)
+* Mo, 12.12.14, 19:00 - 22:00: Anpassung des Entwurfsklassendiagramm + Bugfix + löschen überflüssiger Codezeilen
+* Di, 13.12.14, 15:00 - 15:30: Bugfix
 
 == Till Köhler ==
 <b>Gesamt (Stand 11.01.15): 189,25 h</b>
