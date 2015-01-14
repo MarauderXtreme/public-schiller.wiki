@@ -61,7 +61,7 @@ Die Redlinks werden nach und nach mit einer gültigen URL versehen.
 |-
 | Januar
 | [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2015-01-07.pdf Tutorentreffen 2015-01-07]
-| [[Tutorentreffen 2015-01-14]]
+| [https://github.com/MarauderXtreme/public-schiller/blob/master/protokolle/tutorentreffen/2015-01-14.pdf Tutorentreffen 2015-01-14]
 | ---
 | ---
 |}
