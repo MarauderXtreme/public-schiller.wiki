@@ -286,9 +286,15 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 21.12. - Bugfixes in den Klassen Raum und Datum 22:10-22:40
 * 22.12. - Schreiben und Überprüfen der Tests, Event entfernen und Raum entfernen zum Interface hinzugefügt 19:00-21:30 
 * 03.01. - Bearbeiten des Kundenwunsches - Sitzplatzbuchung per Knopfdruck hinzugefügt 17:00-21:00
+* 06.01. - Tutorentreffen 11:10-12:25 , 12:25-13:00 Bugfixing bei der Fehleranzeige
 * 09.01. - Anpassung und Vorbereitung des Codes, sodass ein Event eine dauer innehaben kann 18:00-19:00
+* 10.01. - JavaDoc ergänzt und überflüssige Funktionen enfernt oder ersetzt 15:00-16:30
 * 11.01. - Events eine Dauer hinzugefügt und backend Logik programmiert, sodass nicht zwei Events zur selben Zeit im selben Raum hinzugefügt werden können, userinterface angepasst und Bugs behoben 23:30-03:45
 * 12.01. - Bugfixing aller bekannten Probleme im Zusammenhang mit Kalender und Raummanagement 22:30-05:00
+* 13.01. - Validierung der Eingaben im Backend begonnen, Nach Bugs gesucht, Code vereinfacht, Funktionen durchgetestet 21:00-04:45
+* 14.01. - Code aufgeräumt, überflüssige funktionen und Ausgaben entfernt und Bugs gesucht+behoben 16:30-18:30, Verbesserung des Interfaces, Bugs im Controller und Calendar korrigiert, Code schlanker gemacht 21:00-03:30
+* 15.01. -  Endbearbeitung von Raumanzeige und Eventanzeige für Kunde, Behebung letzter gefundener Bugs und Entfernen von überflüssigen Konsolenausgaben 13:00 - 17:30
+
 
 == Christoph Kepler ==
 <b>Gesamt (Stand 11.01.14): 191,07 h</b>
