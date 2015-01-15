@@ -237,7 +237,8 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Di, 13.01.15 15:30 - 19:30: Erstellung einer Arbeitszeitenübersicht; Erstellung eines Projektberichtes; Erstellung des Projekt-Abgabeordners; Exportieren der JavaDoc; Hilfe bei Fixings im Kalender
 * Mi, 14.01.15 11:10 - 12:10: Tutorentreffen (siehe Protokoll)
 * Mi, 14.01.15 14:00 - 15:30: Erstellung des Sitzungsprotokolls Tutorentreffen 2015-01-14 mit Latex; Überarbeitung des Entwurfs-Klassendiagrammes; Überarbeitung des Projekt-Abgabeordners
-* Do, 15.01.15 15:00 - 17:30: Letzte Änderungen am Projekt, Abschluss des Projektes, Fertigstellung des Projektordners
+* Do, 15.01.15 15:00 - 17:30: Letzte Änderungen am Projekt, Abschluss des Projektes
+* Do, 15.01.15 22:00 - 23:00: Fertigstellung und Upload des Projektordners
 
 == Maximilian Dühr ==
 <b>Gesamt (Stand 11.01.15): 103,5 h</b>
