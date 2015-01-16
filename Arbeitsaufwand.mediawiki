@@ -76,6 +76,10 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 10.01. - Artikel hinzufügen, Validation anpassen - 11:15-12:00
 * 12.01. - Teambesprechung - 13:00-14:30
 * 12.01. - JavaDoc erweitert, Entwurfsklassendiagramm aktualisieren, Image Validation geändert - 16:30-18:00
+* 13.01. - Erstellung der Struktur der Präsentation und der Präsentationsfolien - 15:00-16:00
+* 14.01. - Tutorbesprechung - 11:10-12:10
+* 14.01. - Besprechung und Erweiterung der Präsentation mit Philipp Jäschke - 12:10-12:40
+* 16.01. - Aufbereitung des Materials und Fertigstellung der Präsentation - 16:00-16:45
 
 == Philipp Jäschke ==
 <b>Gesamt (Stand 11.01.15): 177,75 h</b>
