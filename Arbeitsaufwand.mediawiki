@@ -362,7 +362,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Fr, 09.01.15 0730 - 1630: GUI-Fixes, Implementation Wunschkriterium Statistic
 * So, 11.01.15 1420 - 1745: Letzte Arbeiten an der Entwicklerdoku
 * Mo, 12.01.15 1300 - 1500: Gruppentreffen (siehe Protokoll)
-* Mo, 12.01.15 2255 - 0010: 
-* Mi, 14.01.15 0825 - 1030: 
+* Mo, 12.01.15 2255 - 0010: GUI Updates
+* Mi, 14.01.15 0825 - 1030: Update Entwicklerdoku 
 * Mi, 14.01.15 1110 - 1210: Tutorentreffen (siehe Protokoll)
-* Do, 15.01.15 1900 - 2235: 
+* Do, 15.01.15 1900 - 2235: leere HTML-Attribute behoben, Update der GUI, Update Entiwcklerdoku, Bearbeitung der Seite, finale Änderungen
