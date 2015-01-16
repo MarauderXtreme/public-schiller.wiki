@@ -149,7 +149,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Di, 13.01.15, 15:00 - 15:30: Bugfix
 
 == Till Köhler ==
-<b>Gesamt (Stand 11.01.15): 189,25 h</b>
+<b>Gesamt (Stand 11.01.15): 201,50 h</b>
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
 * So, 19.10.14, 13:00 - 18:00: Download/Installation/Einrichtung von Spring Tool Suite, Maven, Git und GitHub for Windows; Grobentwurf Anwendungsfalldiagramm
@@ -245,7 +245,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Do, 15.01.15 22:00 - 23:00: Fertigstellung und Upload des Projektordners
 
 == Maximilian Dühr ==
-<b>Gesamt (Stand 11.01.15): 103,5 h</b>
+<b>Gesamt (Stand 19.01.15): 135,83 h</b>
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
 * 18.10. - Software einrichten 16:00-18:30
 * 20.10. - Teambesprechung - 13:00-14:30
@@ -302,7 +302,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 15.01. -  Endbearbeitung von Raumanzeige und Eventanzeige für Kunde, Behebung letzter gefundener Bugs und Entfernen von überflüssigen Konsolenausgaben 13:00 - 17:30
 
 == Christoph Kepler ==
-<b>Gesamt (Stand 11.01.14): 191,07 h</b>
+<b>Gesamt (Stand 19.01.14): 201,00 h</b>
 * Di, 14.10.14 1730 - 1800: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14 0735 - 0940: Inbetriebnahme der Website, Einrichtung von Fusionforge
 * So, 19.10.14 0900 - 1110: Eclipse, STS, Maven, Salespoint
