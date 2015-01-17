@@ -1,7 +1,7 @@
 Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 
 == Philipp Waack ==
-<b>Gesamt (Stand 18.01.15): 186,33 h</b>
+<b>Gesamt (Stand 18.01.15): 189,33 h</b>
 * 14.10. - Tutorbesprechung & Kundengespräch - 17:30-18:00
 * 16.10. - Projektverlauf erstellen - 12:00-13:30
 * 17.10. - Projektverlauf erstellen - 15:00-16:00
@@ -83,7 +83,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 18.01. - Vorbereitung für die Endpräsentation - 19:00-22:00
 
 == Philipp Jäschke ==
-<b>Gesamt (Stand 11.01.15): 177,75 h</b>
+<b>Gesamt (Stand 18.01.15): 189,75 h</b>
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
 * So, 19.10.14, 17:00 - 20:00: Einrichtung der Software (STS, Maven Git) und erster Entwurf Anwendungsfalldiagramm
