@@ -80,6 +80,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * 14.01. - Tutorbesprechung - 11:10-12:10
 * 14.01. - Besprechung und Erweiterung der Präsentation mit Philipp Jäschke - 12:10-12:40
 * 16.01. - Aufbereitung des Materials und Fertigstellung der Präsentation - 16:00-16:45
+* 18.01. - Vorbereitung für die Endpräsentation - 19:00-22:00
 
 == Philipp Jäschke ==
 <b>Gesamt (Stand 11.01.15): 177,75 h</b>
@@ -147,9 +148,13 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mo, 12.01.15, 13:00 - 15:00: Gruppentreffen (siehe Protokoll)
 * Mo, 12.01.15, 19:00 - 22:00: Anpassung des Entwurfsklassendiagramm + Bugfix + löschen überflüssiger Codezeilen
 * Di, 13.01.15, 15:00 - 15:30: Bugfix
+* Mi, 14.01.15, 11:10 - 12:40: Tutorentreffen (siehe Protokoll) + Überarbeitung der Präsentation
+* Mi, 14.01.15, 19:00 - 20:00: Bugsuche
+* Do, 15.01.15, 17:00 - 18:00: Bugsuche
+* So, 18.01.15, 19:00 - 22:00: Vorbereitung für die Endpräsentation
 
 == Till Köhler ==
-<b>Gesamt (Stand 18.01.15): 201,50 h</b>
+<b>Gesamt (Stand 18.01.15): 201,75 h</b>
 * Di, 14.10.14, 17:30 - 18:00: Tutorentreffen (siehe Protokoll)
 * Fr, 17.10.14, 17:15 - 19:15: Gruppentreffen (siehe Protokoll)
 * So, 19.10.14, 13:00 - 18:00: Download/Installation/Einrichtung von Spring Tool Suite, Maven, Git und GitHub for Windows; Grobentwurf Anwendungsfalldiagramm
@@ -243,6 +248,7 @@ Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 * Mi, 14.01.15 14:00 - 15:30: Erstellung des Sitzungsprotokolls Tutorentreffen 2015-01-14 mit Latex; Überarbeitung des Entwurfs-Klassendiagrammes; Überarbeitung des Projekt-Abgabeordners
 * Do, 15.01.15 15:00 - 17:30: Letzte Änderungen am Projekt, Abschluss des Projektes
 * Do, 15.01.15 22:00 - 23:00: Fertigstellung und Upload des Projektordners
+* Sa, 17.01.15 13:15 - 13:30: Fertigstellung der Arbeitszeitstatistiken
 
 == Maximilian Dühr ==
 <b>Gesamt (Stand 18.01.15): 135,83 h</b>
