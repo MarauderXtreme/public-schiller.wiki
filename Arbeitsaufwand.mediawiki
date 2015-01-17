@@ -1,7 +1,7 @@
 Dies ist die Seite zum Protokollieren des Arbeitsaufwandes für jedes einzelne Teammitglied.
 
 == Gesamtstatistik ==
-[https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Arbeitszeiten.pdf HIER] gehts zur Gesamtstatistik des Arbeitsaufwandes.
+[https://github.com/MarauderXtreme/public-schiller/blob/master/dokumente/Arbeitsaufwand.pdf HIER] gehts zur Gesamtstatistik des Arbeitsaufwandes.
 
 == Philipp Waack ==
 <b>Gesamt (Stand 18.01.15): 189,33 h</b>
