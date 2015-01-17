@@ -1,6 +1,5 @@
 * [[Home | Startseite]]
 * [[Aufgabenstellung | Aufgabenstellung]]
-* [[Projektplan | Projektplan]]
 * [[Wichtige Dokumente | Wichtige Dokumente]]
 * [[Sitzungsprotokolle | Sitzungsprotokolle]]
 * [[Arbeitsaufwand | Arbeitsaufwand]]
